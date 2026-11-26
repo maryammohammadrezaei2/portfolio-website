@@ -1,152 +1,1487 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Maryam | Portfolio</title>
-  <style>
-    :root { --max: 980px; }
-    body { margin:0; font-family: Arial, sans-serif; color:#111; background:#fff; line-height:1.6; }
-    header { padding:40px 16px 10px; border-bottom:1px solid #eee; }
-    .wrap { max-width: var(--max); margin: 0 auto; }
-    h1 { margin:0 0 8px; font-size: 34px; }
-    .subtitle { margin:0; color:#444; }
-    nav { margin-top:14px; display:flex; gap:14px; flex-wrap:wrap; }
-    nav a { color:#111; text-decoration:none; padding:8px 10px; border:1px solid #eee; border-radius:10px; }
-    nav a:hover { border-color:#bbb; }
-    section { padding:28px 16px; }
-    h2 { font-size:22px; margin:0 0 10px; }
-    .grid { display:grid; grid-template-columns: 1fr; gap:12px; }
-    @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
-    .card { border:1px solid #eee; border-radius:16px; padding:16px; }
-    .tag { display:inline-block; border:1px solid #eee; border-radius:999px; padding:6px 10px; margin:6px 6px 0 0; font-size:14px; }
-    .muted { color:#555; }
-    .btn { display:inline-block; margin-top:10px; padding:10px 12px; border-radius:12px; border:1px solid #111; text-decoration:none; color:#111; }
-    footer { padding:26px 16px; border-top:1px solid #eee; color:#555; }
-    .small { font-size:14px; }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <h1>Maryam Mohammadrezaei</h1>
-      <p class="subtitle">  Frontend Developer | WordPress & UI Designer | Ottawa, Canada</p>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Maryam Mohammadrezaei — Front-End Web Developer | Ottawa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { margin: 0; }
 
-  <section id="about">
-    <div class="wrap">
-      <h2>About</h2>
-      <p class="muted">
-  I’m a Frontend Developer in Ottawa focused on building clean, responsive websites. I work with WordPress/Elementor and HTML/CSS/JavaScript to create fast, user-friendly pages that help businesses look professional and convert visitors into customers.
-</p>
+      :root {
+        --bg: #f4f4f1;
+        --surface: #ffffff;
+        --surface-2: #ececea;
+        --ink: #191c1a;
+        --ink-2: #4c534e;
+        --line: #d9dcd6;
+        --accent: #1e5b4a;
+        --accent-ink: #ffffff;
+        --accent-soft: #e2efe9;
+        --gold: #b07d2b;
+        --radius: 14px;
+        --font-head: "Sora", system-ui, sans-serif;
+        --font-body: "Public Sans", system-ui, sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #101312;
+          --surface: #181c1a;
+          --surface-2: #222724;
+          --ink: #eef1ee;
+          --ink-2: #a9b3ac;
+          --line: #2e3531;
+          --accent: #4cc2a0;
+          --accent-ink: #0c1a15;
+          --accent-soft: #1d2f28;
+          --gold: #d3a24f;
+        }
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-body);
+        font-size: 16px;
+        line-height: 1.55;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--accent); }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
 
-<div style="margin-top:20px;">
-  <p style="font-weight:bold; font-size:18px;">
-    Available for full-time, part-time, contract, or freelance roles in Ottawa.
-  </p>
+      /* ---------- Hub intro ---------- */
+      .hub-intro { padding: 44px 0 8px; }
+      .hub-intro h1 {
+        font-family: var(--font-head);
+        font-size: clamp(30px, 5.4vw, 46px);
+        line-height: 1.12;
+        letter-spacing: -0.02em;
+        margin: 0 0 14px;
+        max-width: 20ch;
+      }
+      .hub-intro p.lede { font-size: 18px; color: var(--ink-2); max-width: 62ch; margin: 0 0 20px; }
+      .skill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; padding: 0; list-style: none; }
+      .skill-row li {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+        padding: 7px 14px; font-size: 14px; font-weight: 600;
+      }
+      .skill-row li.hot { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
 
-  <a href="mailto:maryam.mohammadrezaei2@gmail.com" style="
-    background:#000;
-    color:#fff;
-    padding:12px 18px;
-    border-radius:8px;
-    text-decoration:none;
-    font-weight:bold;
-    display:inline-block;
-    margin-top:10px;">
-    🚀 Contact Me for Opportunities
-  </a>
-</div>
-</div>
-    </div>
-  </section>
+      /* ---------- Project cards ---------- */
+      .projects { padding: 30px 0 10px; }
+      .projects h2, .stage-head h2, .map-sec h2, .notes-sec h2 {
+        font-family: var(--font-head); font-size: clamp(22px, 3.4vw, 30px);
+        letter-spacing: -0.015em; margin: 0 0 6px;
+      }
+      .sec-sub { color: var(--ink-2); margin: 0 0 22px; max-width: 66ch; }
+      .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+      .proj-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        overflow: hidden; display: flex; flex-direction: column;
+      }
+      .proj-card .thumb { aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface-2); }
+      .proj-card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+      .proj-card .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+      .proj-card h3 { font-family: var(--font-head); font-size: 19px; margin: 0; letter-spacing: -0.01em; }
+      .proj-card .type { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); margin: 0; }
+      .proj-card p.desc { margin: 0; color: var(--ink-2); font-size: 15px; }
+      .chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 2px 0 0; padding: 0; }
+      .chips li { font-size: 12.5px; font-weight: 600; background: var(--surface-2); border-radius: 6px; padding: 4px 9px; }
+      .proj-card details { border-top: 1px solid var(--line); padding-top: 10px; margin-top: 2px; }
+      .proj-card summary { cursor: pointer; font-weight: 700; font-size: 14.5px; padding: 6px 0; }
+      .proj-card details ul { margin: 6px 0 4px; padding-left: 18px; color: var(--ink-2); font-size: 14.5px; }
+      .proj-card details li { margin-bottom: 5px; }
+      .proj-card .actions { margin-top: auto; padding-top: 8px; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 10px;
+        font: 600 15px var(--font-body); padding: 10px 18px; cursor: pointer; min-height: 44px;
+        text-decoration: none;
+      }
+      .btn:hover { filter: brightness(1.07); }
+      .btn.ghost { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
 
-  <section id="skills">
-    <div class="wrap">
-      <h2>Skills</h2>
-      <div>
-        <span class="tag">WordPress</span>
-        <span class="tag">Elementor</span>
-        <span class="tag">HTML5</span>
-        <span class="tag">CSS3</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">Responsive Design</span>
-        <span class="tag">Basic SEO</span>
-        <span class="tag">Git / GitHub</span>
-      </div>
-    </div>
-  </section>
+      /* ---------- Project viewer ---------- */
+      .stage-sec { padding: 44px 0 10px; }
+      .stage-frame {
+        border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+        background: var(--surface); box-shadow: 0 18px 50px rgba(10, 20, 15, 0.10);
+      }
+      .stage-bar {
+        display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+        background: var(--surface-2); padding: 10px 14px; border-bottom: 1px solid var(--line);
+      }
+      .dots { display: flex; gap: 6px; }
+      .dots span { width: 11px; height: 11px; border-radius: 50%; background: var(--line); }
+      .dots span:nth-child(1) { background: #d96a5a; } .dots span:nth-child(2) { background: #dfae4e; } .dots span:nth-child(3) { background: #5da271; }
+      .urlbar {
+        flex: 1; min-width: 180px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 8px; padding: 7px 12px; font-size: 13.5px; color: var(--ink-2);
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+      .stage-tabs { display: flex; gap: 6px; flex-wrap: wrap; padding: 10px 12px 0; background: var(--surface); }
+      .stage-tabs button {
+        border: 1px solid var(--line); background: var(--surface-2); color: var(--ink);
+        border-radius: 999px; padding: 8px 15px; font: 600 14px var(--font-body); cursor: pointer; min-height: 40px;
+      }
+      .stage-tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+      .stage-note { padding: 10px 16px 14px; font-size: 13.5px; color: var(--ink-2); background: var(--surface); }
+      .site-pane { display: none; }
+      .site-pane.active { display: block; }
+      .stage-view { border-top: 1px solid var(--line); max-height: 78vh; overflow-y: auto; overscroll-behavior: contain; }
 
-  <section id="projects">
-    <div class="wrap">
-      <h2>Projects</h2>
-      <div class="grid">
-        <div class="card">
-          <h3 style="margin:0 0 6px;">Portfolio Website</h3>
-          <p class="muted" style="margin:0;">
-            A responsive single-page portfolio built with HTML/CSS.
-          </p>
-        <a class="btn" href="https://maryammohammadrezaei2.github.io/portfolio-website/" target="_blank">View</a>
+      /* ---------- Skill map + notes ---------- */
+      .map-sec, .notes-sec { padding: 40px 0 8px; }
+      .map-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+      .map-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+      .map-item h3 { margin: 0 0 4px; font-size: 16px; font-family: var(--font-head); }
+      .map-item p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+      .notes-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 22px 24px;
+      }
+      .notes-card h3 { font-family: var(--font-head); margin: 0 0 10px; font-size: 19px; }
+      .notes-card ul { margin: 0; padding-left: 20px; color: var(--ink-2); }
+      .notes-card li { margin-bottom: 7px; }
+      footer.hub-foot { padding: 34px 0 46px; color: var(--ink-2); font-size: 14px; }
+      @media (max-width: 560px) {
+        .card-grid { grid-template-columns: 1fr; }
+        .stage-view { max-height: 82vh; }
+      }
+
+      .img-ph { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 170px; padding: 22px; background: linear-gradient(135deg, #173a2f, #2f6f5e 55%, #c98a2e); color: #fff; text-align: center; }
+      .img-ph-mark { font-family: 'Sora', sans-serif; font-size: 34px; font-weight: 800; letter-spacing: 2px; }
+      .img-ph-cap { font-size: 13.5px; line-height: 1.5; opacity: .93; max-width: 430px; }
+      .proj-card .thumb .img-ph { height: 100%; min-height: 0; border-radius: 0; }
+      figure .img-ph { min-height: 190px; }
+    </style>
+    <style>
+      /* ================= Shared project styles ================= */
+      .mini { font-size: 15.5px; line-height: 1.55; }
+      .mini h1, .mini h2, .mini h3 { line-height: 1.18; margin: 0; }
+      .mini p { margin: 0; }
+      .mini .mwrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+      .mini button { font-family: inherit; cursor: pointer; }
+      .mini input, .mini select, .mini textarea {
+        font: inherit; width: 100%; padding: 11px 13px; border-radius: 9px;
+        border: 1px solid #cfd4d0; background: #fff; color: #1c1f1d; min-height: 44px;
+      }
+      .mini label { display: block; font-weight: 600; font-size: 13.5px; margin-bottom: 6px; }
+      .mini .field { margin-bottom: 14px; }
+      .form-ok {
+        display: none; border-radius: 10px; padding: 14px 16px; font-weight: 600; font-size: 15px;
+      }
+      .form-ok.show { display: block; }
+      .mini .form-ok { scroll-margin-top: 88px; }
+      .mini section[id], .mini header[id] { scroll-margin-top: 64px; }
+      .mini-nav { position: sticky; top: 0; z-index: 30; }
+      .mini-nav .row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 12px; padding-bottom: 12px; }
+      .mini-nav .links { display: flex; gap: 4px; align-items: center; }
+      .mini-nav .links button {
+        background: none; border: 0; font-weight: 600; font-size: 14.5px; padding: 9px 11px; border-radius: 8px; color: inherit;
+      }
+      .burger { display: none; background: none; border: 0; padding: 9px; border-radius: 8px; color: inherit; }
+      @media (max-width: 720px) {
+        .mini-nav .links { display: none; }
+        .mini-nav .links.open {
+          display: flex; flex-direction: column; align-items: stretch; position: absolute;
+          left: 12px; right: 12px; top: calc(100% + 4px); padding: 10px; border-radius: 12px;
+        }
+        .burger { display: inline-flex; }
+        .mini-nav { position: sticky; }
+        .mini-nav .mwrap { position: relative; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <!-- ================= INTRO ================= -->
+      <section class="hub-intro">
+        <h1>I build clean, responsive websites for local businesses.</h1>
+        <p class="lede">
+          I'm Maryam Mohammadrezaei, a front-end web developer based in Ottawa, Ontario,
+          working in Toronto and Ottawa. I design and build websites with HTML, CSS and
+          JavaScript, React and Tailwind CSS, and with WordPress, Elementor and WooCommerce —
+          from online stores and restaurant bookings to clinic and corporate sites. Below is
+          a selection of my recent work; each project is fully responsive and built to be
+          fast, clear and easy for the owner to update.
+        </p>
+        <ul class="skill-row">
+          <li class="hot">HTML5</li><li class="hot">CSS3</li><li class="hot">JavaScript</li>
+          <li class="hot">React</li><li class="hot">Tailwind CSS</li><li>WordPress</li>
+          <li>Elementor</li><li>WooCommerce</li><li>Responsive design</li><li>Forms &amp; booking</li><li>SEO basics</li><li>Git &amp; GitHub</li>
+        </ul>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section class="projects" id="projects">
+        <h2>Selected work</h2>
+        <p class="sec-sub">Recent projects for businesses in Toronto and Ottawa — retail, hospitality, healthcare and professional services.</p>
+        <div class="card-grid">
+
+          <article class="proj-card">
+            <div class="thumb"><div class="img-ph" role="img" aria-label="Team collaborating around a table with laptops in a bright modern office"><span class="img-ph-mark" aria-hidden="true">NS</span><span class="img-ph-cap">Team collaborating around a table with laptops in a bright modern office</span></div></div>
+            <div class="body">
+              <p class="type">Agency Website · Custom Code</p>
+              <h3>Northbeam Studio</h3>
+              <p class="desc">Website for a Toronto design studio — services, selected work, a clear four-step process and a contact form. Designed and hand-coded from scratch.</p>
+              <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <ul>
+                  <li>Hand-coded with semantic HTML and modern CSS — no page builder.</li>
+                  <li>Sticky navigation with mobile menu, services list, work gallery and process section.</li>
+                  <li>Contact form with full validation and inline confirmation.</li>
+                </ul>
+              </details>
+              <div class="actions"><button class="btn" data-open-site="agency">View project</button></div>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="thumb"><div class="img-ph" role="img" aria-label="Barista pouring steamed milk into a cup, creating latte art"><span class="img-ph-mark" aria-hidden="true">E&O</span><span class="img-ph-cap">Barista pouring steamed milk into a cup, creating latte art</span></div></div>
+            <div class="body">
+              <p class="type">E-Commerce · WooCommerce</p>
+              <h3>Ember &amp; Oak Coffee Roasters</h3>
+              <p class="desc">Online store for a Toronto coffee roastery — product catalogue, cart and checkout, with Canada-wide shipping and roast-date freshness front and centre.</p>
+              <ul class="chips"><li>WooCommerce</li><li>WordPress</li><li>Shopping cart</li><li>CAD pricing</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <ul>
+                  <li>Product grid with roast notes, pricing and add-to-cart.</li>
+                  <li>Slide-in cart with quantity controls, subtotal and a free-shipping threshold.</li>
+                  <li>Story and reviews sections to build trust and repeat orders.</li>
+                </ul>
+              </details>
+              <div class="actions"><button class="btn" data-open-site="coffee">View project</button></div>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="thumb"><div class="img-ph" role="img" aria-label="Warm, rustic Italian trattoria dining room with set tables and wine shelves"><span class="img-ph-mark" aria-hidden="true">ST</span><span class="img-ph-cap">Warm, rustic Italian trattoria dining room with set tables and wine shelves</span></div></div>
+            <div class="body">
+              <p class="type">Restaurant Website · Wix</p>
+              <h3>Saffron Table</h3>
+              <p class="desc">Website for an Italian trattoria in Leslieville, Toronto — seasonal menus, private events and online table reservations.</p>
+              <ul class="chips"><li>Wix</li><li>Menu design</li><li>Reservations</li><li>JavaScript</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <ul>
+                  <li>Full-bleed hero and warm, editorial layout that matches the dining room.</li>
+                  <li>Tabbed menu — starters, mains, desserts &amp; drinks — with prices.</li>
+                  <li>Reservation form confirming date, time and party size instantly.</li>
+                </ul>
+              </details>
+              <div class="actions"><button class="btn" data-open-site="restaurant">View project</button></div>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="thumb"><div class="img-ph" role="img" aria-label="Bright modern dental clinic treatment room with two dental chairs"><span class="img-ph-mark" aria-hidden="true">BD</span><span class="img-ph-cap">Bright modern dental clinic treatment room with two dental chairs</span></div></div>
+            <div class="body">
+              <p class="type">Clinic Website · WordPress + Elementor</p>
+              <h3>Brightpath Dental</h3>
+              <p class="desc">Website for an Ottawa dental clinic — services, patient reviews, FAQs and online appointment requests, structured for local search.</p>
+              <ul class="chips"><li>WordPress</li><li>Elementor</li><li>FAQ accordion</li><li>Booking form</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <ul>
+                  <li>Top info bar with phone and hours, followed by a six-service grid.</li>
+                  <li>Why-choose-us checklist, star-rated patient reviews and an FAQ accordion.</li>
+                  <li>Appointment-request form with confirmation, plus local SEO structure throughout.</li>
+                </ul>
+              </details>
+              <div class="actions"><button class="btn" data-open-site="dental">View project</button></div>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="thumb"><div class="img-ph" role="img" aria-label="Stylist working on a client&#x27;s hair in a bright modern salon"><span class="img-ph-mark" aria-hidden="true">LH</span><span class="img-ph-cap">Stylist working on a client&#x27;s hair in a bright modern salon</span></div></div>
+            <div class="body">
+              <p class="type">Salon Website · Online Booking</p>
+              <h3>Lumen Hair Studio</h3>
+              <p class="desc">Website for an Ottawa hair studio — full price list, stylist profiles and step-by-step online booking with instant confirmation.</p>
+              <ul class="chips"><li>Wix</li><li>Elementor</li><li>Booking system</li><li>JavaScript</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <ul>
+                  <li>Priced services list and stylist profiles with specialties.</li>
+                  <li>Multi-step booking: service → stylist → date → time, with a confirmation summary.</li>
+                  <li>Built in vanilla JavaScript with clear, friendly state handling.</li>
+                </ul>
+              </details>
+              <div class="actions"><button class="btn" data-open-site="salon">View project</button></div>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="thumb"><div class="img-ph" role="img" aria-label="Lawyers and a client reviewing a contract around a table in a modern office"><span class="img-ph-mark" aria-hidden="true">HL</span><span class="img-ph-cap">Lawyers and a client reviewing a contract around a table in a modern office</span></div></div>
+            <div class="body">
+              <p class="type">Corporate Website · WordPress</p>
+              <h3>Hartwell Legal</h3>
+              <p class="desc">Website for a Toronto law firm — practice areas, lawyer profiles and consultation requests, in a formal, trust-first design.</p>
+              <ul class="chips"><li>WordPress</li><li>Elementor</li><li>Corporate</li><li>Contact form</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <ul>
+                  <li>Practice-area sections, team profiles and a results band.</li>
+                  <li>Consultation-request form with confirmation.</li>
+                  <li>Tone and layout tailored to a professional-services audience.</li>
+                </ul>
+              </details>
+              <div class="actions"><button class="btn" data-open-site="legal">View project</button></div>
+            </div>
+          </article>
+
         </div>
+      </section>
 
-        <div class="card">
-          <h3 style="margin:0 0 6px;">JavaScript To-Do App</h3>
-          <p class="muted" style="margin:0;">
-           A simple and responsive to-do app built with HTML, CSS, and JavaScript.
-          </p>
-          <a class="btn" href="#" onclick="alert('Next step: we will create this repo and link it.'); return false;">View</a>
+      <!-- ================= PROJECT VIEWER ================= -->
+      <section class="stage-sec" id="stage">
+        <div class="stage-head">
+          <h2>Explore the projects</h2>
+          <p class="sec-sub">Browse each website below — use the tabs to switch between projects. Menus, the shopping cart, reservations and booking all work right here.</p>
         </div>
+        <div class="stage-frame">
+          <div class="stage-bar">
+            <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="urlbar" id="urlbar">https://northbeamstudio.ca</div>
+          </div>
+          <div class="stage-tabs" role="tablist" aria-label="Projects">
+            <button role="tab" aria-selected="true" data-site="agency">Northbeam Studio</button>
+            <button role="tab" aria-selected="false" data-site="coffee">Ember &amp; Oak</button>
+            <button role="tab" aria-selected="false" data-site="restaurant">Saffron Table</button>
+            <button role="tab" aria-selected="false" data-site="dental">Brightpath Dental</button>
+            <button role="tab" aria-selected="false" data-site="salon">Lumen Hair Studio</button>
+            <button role="tab" aria-selected="false" data-site="legal">Hartwell Legal</button>
+          </div>
+          <p class="stage-note" id="stage-note">Northbeam Studio — agency website · HTML5 · CSS3 · JavaScript</p>
+          <div class="stage-view" id="stage-view">
 
-        <div class="card">
-          <h3 style="margin:0 0 6px;">WordPress Business Site</h3>
-          <p class="muted" style="margin:0;">
-            A WordPress website built with Elementor + custom CSS.
-          </p>
-          <a class="btn" href="#" onclick="alert('If you have a real site link, we can put it here.'); return false;">View</a>
+          <!-- Northbeam Studio -->
+          <div class="site-pane active" data-pane="agency">
+            <style>
+              .ag { background:#fbfbf9; color:#171a26; font-family:"Public Sans",system-ui,sans-serif; }
+              .ag .mini-nav { background:rgba(251,251,249,.94); border-bottom:1px solid #e4e4dc; backdrop-filter:blur(6px); }
+              .ag .logo { font-family:"Sora",sans-serif; font-weight:800; font-size:20px; letter-spacing:-.02em; }
+              .ag .logo em { color:#e4572e; font-style:normal; }
+              .ag .links.open { background:#fff; border:1px solid #e4e4dc; box-shadow:0 14px 34px rgba(20,20,30,.13); }
+              .ag .links button:hover { background:#f0efe8; }
+              .ag .cta { background:#171a26; color:#fff; border:0; border-radius:9px; padding:11px 18px; font-weight:700; min-height:44px; }
+              .ag-hero { padding:56px 0 30px; }
+              .ag-hero h1 { font-family:"Sora",sans-serif; font-size:clamp(32px,5.6vw,52px); font-weight:800; letter-spacing:-.025em; max-width:15ch; }
+              .ag-hero h1 .hl { color:#e4572e; }
+              .ag-hero p { color:#4c4f5e; font-size:18px; max-width:56ch; margin-top:16px; }
+              .ag-hero .row-cta { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
+              .ag-btn { background:#e4572e; color:#fff; border:0; border-radius:10px; padding:13px 22px; font-weight:700; min-height:48px; font-size:15.5px; }
+              .ag-btn.dark { background:#171a26; }
+              .ag-btn.line { background:transparent; color:#171a26; border:1.5px solid #171a26; }
+              .ag-stats { display:flex; gap:34px; flex-wrap:wrap; margin-top:36px; padding-top:22px; border-top:1px solid #e4e4dc; }
+              .ag-stats b { font-family:"Sora",sans-serif; font-size:26px; display:block; }
+              .ag-stats span { color:#6a6e80; font-size:13.5px; }
+              .ag-hero-img { margin:34px 0 0; border-radius:16px; overflow:hidden; }
+              .ag-hero-img img { width:100%; height:340px; object-fit:cover; }
+              .ag-sec { padding:46px 0; }
+              .ag-sec.alt { background:#171a26; color:#f2f1ec; }
+              .ag-sec h2 { font-family:"Sora",sans-serif; font-size:clamp(24px,3.6vw,34px); letter-spacing:-.02em; margin-bottom:8px; }
+              .ag-sec .sub { color:#6a6e80; max-width:58ch; }
+              .ag-sec.alt .sub { color:#a7aabb; }
+              .ag-svc { border-top:1px solid #e0e0d6; margin-top:26px; }
+              .ag-svc .item { display:grid; grid-template-columns:56px 1fr auto; gap:16px; align-items:baseline; padding:20px 4px; border-bottom:1px solid #e0e0d6; }
+              .ag-svc .num { font-family:"Sora",sans-serif; color:#e4572e; font-weight:700; }
+              .ag-svc h3 { font-family:"Sora",sans-serif; font-size:19px; margin-bottom:4px; }
+              .ag-svc p { color:#5b5e6e; font-size:14.5px; max-width:52ch; }
+              .ag-svc .price { font-weight:700; white-space:nowrap; }
+              .ag-work { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:26px; }
+              .ag-work figure { margin:0; border-radius:14px; overflow:hidden; position:relative; }
+              .ag-work img { width:100%; height:230px; object-fit:cover; }
+              .ag-work figcaption { position:absolute; left:0; right:0; bottom:0; padding:34px 16px 13px; color:#fff; font-weight:700; background:linear-gradient(transparent, rgba(10,10,16,.78)); font-size:15px; }
+              .ag-work figcaption small { display:block; font-weight:500; opacity:.85; font-size:13px; }
+              .ag-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:26px; }
+              .ag-steps .st { border:1px solid #353949; border-radius:12px; padding:18px; }
+              .ag-steps .st b { color:#e4572e; font-family:"Sora",sans-serif; display:block; margin-bottom:8px; font-size:14px; letter-spacing:.08em; }
+              .ag-steps .st h3 { font-size:16.5px; margin-bottom:6px; font-family:"Sora",sans-serif; }
+              .ag-steps .st p { color:#a7aabb; font-size:14px; }
+              .ag-quote { font-size:clamp(19px,2.6vw,24px); font-family:"Sora",sans-serif; font-weight:600; line-height:1.4; max-width:46ch; }
+              .ag-quote-by { margin-top:14px; color:#6a6e80; font-size:14.5px; }
+              .ag-form { background:#fff; border:1px solid #e4e4dc; border-radius:14px; padding:24px; margin-top:24px; }
+              .ag .form-ok { background:#e7f4ec; color:#14532d; }
+              .ag-foot { background:#171a26; color:#a7aabb; padding:30px 0; font-size:14px; }
+              .ag-foot .row { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+              .ag-foot b { color:#fff; font-family:"Sora",sans-serif; }
+              @media (max-width:720px){ .ag-work{grid-template-columns:1fr;} .ag-steps{grid-template-columns:1fr 1fr;} .ag-svc .item{grid-template-columns:40px 1fr;} .ag-svc .price{display:none;} }
+            </style>
+            <div class="mini ag">
+              <nav class="mini-nav">
+                <div class="mwrap row">
+                  <span class="logo">Northbeam<em>.</em></span>
+                  <div class="links" data-links>
+                    <button data-scroll="#ag-services">Services</button>
+                    <button data-scroll="#ag-work">Work</button>
+                    <button data-scroll="#ag-process">Process</button>
+                    <button data-scroll="#ag-contact">Contact</button>
+                    <button class="cta" data-scroll="#ag-contact">Start a project</button>
+                  </div>
+                  <button class="burger" data-burger aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                </div>
+              </nav>
+              <header class="ag-hero">
+                <div class="mwrap">
+                  <h1>Websites &amp; brands that grow <span class="hl">Toronto</span> businesses.</h1>
+                  <p>Northbeam is a small design studio building fast, search-friendly websites for local companies — from first sketch to launch day, in weeks not months.</p>
+                  <div class="row-cta">
+                    <button class="ag-btn" data-scroll="#ag-contact">Start a project</button>
+                    <button class="ag-btn line" data-scroll="#ag-work">See our work</button>
+                  </div>
+                  <div class="ag-stats">
+                    <div><b>40+</b><span>Projects launched</span></div>
+                    <div><b>12</b><span>Industries served</span></div>
+                    <div><b>4.9 / 5</b><span>Average client rating</span></div>
+                    <div><b>3 wks</b><span>Typical time to launch</span></div>
+                  </div>
+                  <div class="ag-hero-img"><div class="img-ph" role="img" aria-label="The Northbeam team collaborating around a table with laptops"><span class="img-ph-mark" aria-hidden="true">NS</span><span class="img-ph-cap">The Northbeam team collaborating around a table with laptops</span></div></div>
+                </div>
+              </header>
+              <section class="ag-sec" id="ag-services">
+                <div class="mwrap">
+                  <h2>What we do</h2>
+                  <p class="sub">Three services, done properly. Every engagement includes responsive design, on-page SEO and analytics setup.</p>
+                  <div class="ag-svc">
+                    <div class="item"><span class="num">01</span><div><h3>Web design &amp; development</h3><p>Custom-coded or WordPress websites that load fast, look sharp on phones, and turn visitors into enquiries.</p></div><span class="price">from $2,400</span></div>
+                    <div class="item"><span class="num">02</span><div><h3>Brand identity</h3><p>Logo, colour palette and typography that make a small business look established from day one.</p></div><span class="price">from $1,100</span></div>
+                    <div class="item"><span class="num">03</span><div><h3>SEO &amp; content</h3><p>Local SEO, Google Business Profile setup and page copy written for the searches your customers actually make.</p></div><span class="price">from $650/mo</span></div>
+                  </div>
+                </div>
+              </section>
+              <section class="ag-sec" id="ag-work" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Selected work</h2>
+                  <p class="sub">Recent launches for Ontario clients.</p>
+                  <div class="ag-work">
+                    <figure><div class="img-ph" role="img" aria-label="Barista pouring latte art for the Ember and Oak coffee website"><span class="img-ph-mark" aria-hidden="true">E&O</span><span class="img-ph-cap">Barista pouring latte art for the Ember and Oak coffee website</span></div><figcaption>Ember &amp; Oak Coffee<small>E-commerce · WooCommerce</small></figcaption></figure>
+                    <figure><div class="img-ph" role="img" aria-label="Bright dental clinic interior for the Brightpath Dental website"><span class="img-ph-mark" aria-hidden="true">BD</span><span class="img-ph-cap">Bright dental clinic interior for the Brightpath Dental website</span></div><figcaption>Brightpath Dental<small>Clinic website · Elementor</small></figcaption></figure>
+                  </div>
+                </div>
+              </section>
+              <section class="ag-sec alt" id="ag-process">
+                <div class="mwrap">
+                  <h2>How a project runs</h2>
+                  <p class="sub">A clear four-step process, so you always know what happens next.</p>
+                  <div class="ag-steps">
+                    <div class="st"><b>STEP 1</b><h3>Discover</h3><p>A 30-minute call about your goals, customers and competitors.</p></div>
+                    <div class="st"><b>STEP 2</b><h3>Design</h3><p>Homepage concept within a week; two revision rounds included.</p></div>
+                    <div class="st"><b>STEP 3</b><h3>Build</h3><p>Development, content loading and testing on real devices.</p></div>
+                    <div class="st"><b>STEP 4</b><h3>Launch</h3><p>Go-live, analytics, and a training video so you can edit it yourself.</p></div>
+                  </div>
+                </div>
+              </section>
+              <section class="ag-sec">
+                <div class="mwrap">
+                  <p class="ag-quote">“Northbeam rebuilt our site in three weeks. Online bookings doubled in the first month — and I can finally update pages myself.”</p>
+                  <p class="ag-quote-by">— Sarah Linden, Owner, Lumen Hair Studio, Ottawa</p>
+                </div>
+              </section>
+              <section class="ag-sec" id="ag-contact" style="padding-top:4px;">
+                <div class="mwrap">
+                  <h2>Tell us about your project</h2>
+                  <p class="sub">We reply within one business day.</p>
+                  <form class="ag-form" data-contact-form novalidate>
+                    <div class="field"><label for="ag-name">Your name</label><input id="ag-name" name="name" required autocomplete="name" placeholder="e.g. Alex Tremblay" /></div>
+                    <div class="field"><label for="ag-email">Email</label><input id="ag-email" name="email" type="email" required autocomplete="email" placeholder="you@company.ca" /></div>
+                    <div class="field"><label for="ag-msg">What do you need?</label><textarea id="ag-msg" name="message" rows="4" required placeholder="A new website for my…"></textarea></div>
+                    <p class="form-ok" data-ok>Thanks — your message is on its way. We reply within one business day.</p>
+                    <button class="ag-btn dark" type="submit" style="margin-top:12px;">Send message</button>
+                  </form>
+                </div>
+              </section>
+              <footer class="ag-foot">
+                <div class="mwrap row">
+                  <span><b>Northbeam Studio</b> · 401 Richmond St W, Toronto, ON</span>
+                  <span>hello@northbeamstudio.ca · (416) 555-0148</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+
+          <!-- Ember & Oak -->
+          <div class="site-pane" data-pane="coffee">
+            <style>
+              .cf { background:#faf6f0; color:#2b1d12; font-family:"Public Sans",system-ui,sans-serif; position:relative; }
+              .cf .announce { background:#2b1d12; color:#f3e7d7; text-align:center; font-size:13.5px; padding:9px 14px; font-weight:600; letter-spacing:.02em; }
+              .cf .mini-nav { background:#faf6f0; border-bottom:1px solid #e7dccb; }
+              .cf .logo { font-family:"Playfair Display",serif; font-weight:700; font-size:22px; }
+              .cf .logo span { color:#b4551f; }
+              .cf .links.open { background:#fffdf9; border:1px solid #e7dccb; box-shadow:0 14px 34px rgba(60,35,10,.16); }
+              .cf .cart-btn { position:relative; background:#b4551f; color:#fff; border:0; border-radius:9px; padding:10px 16px; font-weight:700; min-height:44px; }
+              .cf .cart-count { position:absolute; top:-8px; right:-8px; background:#2b1d12; color:#fff; border-radius:999px; min-width:22px; height:22px; display:inline-flex; align-items:center; justify-content:center; font-size:12px; padding:0 5px; }
+              .cf-hero { display:grid; grid-template-columns:1.05fr 1fr; }
+              .cf-hero .txt { padding:52px 34px 52px max(22px, calc((100vw - 1060px)/2 + 22px)); padding-left:22px; display:flex; flex-direction:column; justify-content:center; }
+              @media (min-width:1100px){ .cf-hero .txt{ padding-left:calc((100vw - 1060px)/2 + 22px);} }
+              .cf-hero h1 { font-family:"Playfair Display",serif; font-size:clamp(32px,4.6vw,48px); font-weight:700; }
+              .cf-hero h1 em { color:#b4551f; }
+              .cf-hero p { color:#6d5844; margin-top:14px; font-size:17px; max-width:44ch; }
+              .cf-btn { background:#b4551f; color:#fff; border:0; border-radius:10px; padding:13px 22px; font-weight:700; min-height:48px; align-self:flex-start; margin-top:24px; }
+              .cf-hero .img img { width:100%; height:100%; min-height:320px; object-fit:cover; }
+              .cf-sec { padding:44px 0; }
+              .cf-sec h2 { font-family:"Playfair Display",serif; font-size:clamp(25px,3.4vw,34px); margin-bottom:6px; }
+              .cf-sec .sub { color:#6d5844; }
+              .cf-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:26px; }
+              .cf-prod { background:#fffdf9; border:1px solid #e7dccb; border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+              .cf-prod .bag { height:128px; display:flex; align-items:center; justify-content:center; }
+              .cf-prod .info { padding:16px 18px 18px; display:flex; flex-direction:column; gap:6px; flex:1; }
+              .cf-prod h3 { font-family:"Playfair Display",serif; font-size:19px; }
+              .cf-prod .notes { color:#6d5844; font-size:14px; }
+              .cf-prod .meta { display:flex; justify-content:space-between; align-items:center; margin-top:auto; padding-top:10px; }
+              .cf-prod .price { font-weight:800; font-size:17px; }
+              .cf-prod .roast { font-size:12px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:#b4551f; }
+              .cf-add { background:#2b1d12; color:#fff; border:0; border-radius:9px; padding:10px 16px; font-weight:700; min-height:44px; }
+              .cf-add.added { background:#2e7d46; }
+              .cf-story { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; }
+              .cf-story img { border-radius:14px; width:100%; height:300px; object-fit:cover; }
+              .cf-story p { color:#6d5844; margin-top:12px; }
+              .cf-reviews { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; }
+              .cf-rev { background:#fffdf9; border:1px solid #e7dccb; border-radius:12px; padding:18px; }
+              .cf-rev .stars { color:#b4551f; letter-spacing:2px; }
+              .cf-rev p { margin-top:8px; font-size:14.5px; }
+              .cf-rev b { display:block; margin-top:10px; font-size:13.5px; color:#6d5844; }
+              .cf-foot { background:#2b1d12; color:#d9c7ae; padding:32px 0; font-size:14.5px; }
+              .cf-foot .cols { display:flex; gap:30px; flex-wrap:wrap; justify-content:space-between; }
+              .cf-foot b { color:#fff; font-family:"Playfair Display",serif; font-size:17px; }
+              /* cart drawer */
+              .cf-drawer-wrap { position:fixed; inset:0; z-index:200; pointer-events:none; }
+              .cf-scrim { position:absolute; inset:0; background:rgba(30,18,8,.45); opacity:0; transition:opacity .25s; }
+              .cf-drawer { position:absolute; top:0; right:0; bottom:0; width:min(380px,92%); background:#fffdf9; box-shadow:-16px 0 40px rgba(40,20,0,.25); transform:translateX(105%); transition:transform .28s ease; display:flex; flex-direction:column; z-index:50; }
+              .cf-drawer-wrap.open { pointer-events:auto; }
+              .cf-drawer-wrap.open .cf-scrim { opacity:1; }
+              .cf-drawer-wrap.open .cf-drawer { transform:none; }
+              .cf-drawer header { display:flex; justify-content:space-between; align-items:center; padding:16px 18px; border-bottom:1px solid #e7dccb; }
+              .cf-drawer header b { font-family:"Playfair Display",serif; font-size:19px; }
+              .cf-drawer .x { background:none; border:0; font-size:22px; line-height:1; padding:8px; min-height:40px; min-width:40px; }
+              .cf-items { flex:1; overflow-y:auto; padding:14px 18px; }
+              .cf-item { display:flex; gap:12px; align-items:center; padding:11px 0; border-bottom:1px dashed #e7dccb; }
+              .cf-item .nm { font-weight:700; font-size:14.5px; }
+              .cf-item .pr { color:#6d5844; font-size:13.5px; }
+              .cf-qty { display:inline-flex; align-items:center; gap:2px; margin-left:auto; }
+              .cf-qty button { width:36px; height:36px; border-radius:8px; border:1px solid #d8c9ae; background:#fff; font-weight:800; font-size:16px; }
+              .cf-qty span { min-width:24px; text-align:center; font-weight:700; }
+              .cf-rm { background:none; border:0; color:#b3261e; font-size:13px; font-weight:700; padding:8px 4px; }
+              .cf-empty { color:#6d5844; text-align:center; padding:34px 10px; }
+              .cf-drawer footer { padding:16px 18px; border-top:1px solid #e7dccb; }
+              .cf-ship { font-size:13.5px; margin-bottom:8px; }
+              .cf-shipbar { height:8px; background:#eee2cd; border-radius:99px; overflow:hidden; margin-bottom:14px; }
+              .cf-shipbar i { display:block; height:100%; background:#2e7d46; width:0; transition:width .3s; }
+              .cf-total { display:flex; justify-content:space-between; font-weight:800; font-size:17px; margin-bottom:12px; }
+              .cf-checkout { width:100%; background:#b4551f; color:#fff; border:0; border-radius:10px; padding:14px; font-weight:800; min-height:50px; font-size:16px; }
+              .cf .form-ok { background:#e7f4ec; color:#14532d; margin-bottom:12px; }
+              @media (max-width:820px){ .cf-grid{grid-template-columns:1fr 1fr;} .cf-reviews{grid-template-columns:1fr;} .cf-story{grid-template-columns:1fr;} .cf-hero{grid-template-columns:1fr;} .cf-hero .img{order:-1;} .cf-hero .img img{min-height:220px; max-height:260px;} }
+              @media (max-width:520px){ .cf-grid{grid-template-columns:1fr;} }
+            </style>
+            <div class="mini cf">
+              <div class="announce">Free Canada-wide shipping on orders over $50 · Roasted every Tuesday in Toronto</div>
+              <nav class="mini-nav">
+                <div class="mwrap row">
+                  <span class="logo">Ember <span>&amp;</span> Oak</span>
+                  <div class="links" data-links>
+                    <button data-scroll="#cf-shop">Shop</button>
+                    <button data-scroll="#cf-story">Our story</button>
+                    <button data-scroll="#cf-reviews">Reviews</button>
+                  </div>
+                  <button class="cart-btn" data-cart-open>Cart <span class="cart-count" data-cart-count>0</span></button>
+                  <button class="burger" data-burger aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                </div>
+              </nav>
+              <header class="cf-hero">
+                <div class="txt">
+                  <h1>Small-batch coffee, roasted <em>under the CN Tower's shadow.</em></h1>
+                  <p>Single-origin beans from farms we know by name, roasted weekly on Ossington Ave and shipped fresh across Canada.</p>
+                  <button class="cf-btn" data-scroll="#cf-shop">Shop the roasts</button>
+                </div>
+                <div class="img"><div class="img-ph" role="img" aria-label="Barista pouring latte art at Ember and Oak"><span class="img-ph-mark" aria-hidden="true">E&O</span><span class="img-ph-cap">Barista pouring latte art at Ember and Oak</span></div></div>
+              </header>
+              <section class="cf-sec" id="cf-shop">
+                <div class="mwrap">
+                  <h2>Shop coffee</h2>
+                  <p class="sub">340 g bags · whole bean or ground · prices in CAD.</p>
+                  <div class="cf-grid" data-products></div>
+                </div>
+              </section>
+              <section class="cf-sec" id="cf-story" style="padding-top:8px;">
+                <div class="mwrap cf-story">
+                  <div class="img-ph" role="img" aria-label="A bag of Ember and Oak coffee beside freshly roasted beans and an espresso cup"><span class="img-ph-mark" aria-hidden="true">E&O</span><span class="img-ph-cap">A bag of Ember and Oak coffee beside freshly roasted beans and an espresso cup</span></div>
+                  <div>
+                    <h2>From a garage roaster to Ossington Ave</h2>
+                    <p>Ember &amp; Oak started in 2019 with a secondhand 5 kg roaster and a Saturday stall at Trinity Bellwoods market. Today we supply forty cafés across the GTA — but every bag is still roasted in small batches, cupped before it ships, and stamped with its roast date.</p>
+                    <p>Visit the roastery café for a free tasting flight every Saturday, 10 am – 2 pm.</p>
+                  </div>
+                </div>
+              </section>
+              <section class="cf-sec" id="cf-reviews" style="padding-top:8px;">
+                <div class="mwrap">
+                  <h2>What subscribers say</h2>
+                  <div class="cf-reviews">
+                    <div class="cf-rev"><span class="stars">★★★★★</span><p>“The Yirgacheffe is the best home espresso I've had outside a café. Delivery to Ottawa took two days.”</p><b>— Priya S., Ottawa</b></div>
+                    <div class="cf-rev"><span class="stars">★★★★★</span><p>“Our office switched its whole coffee program to Ember &amp; Oak. The wholesale team is fantastic.”</p><b>— Daniel M., Toronto</b></div>
+                    <div class="cf-rev"><span class="stars">★★★★★</span><p>“You can taste the roast date. Nothing on a grocery shelf comes close.”</p><b>— Chloé B., Montréal</b></div>
+                  </div>
+                </div>
+              </section>
+              <footer class="cf-foot">
+                <div class="mwrap cols">
+                  <div><b>Ember &amp; Oak Coffee Roasters</b><br />214 Ossington Ave, Toronto, ON</div>
+                  <div>Mon–Fri 7 am – 6 pm<br />Sat–Sun 8 am – 5 pm</div>
+                  <div>hello@emberandoak.ca<br />(416) 555-0119</div>
+                </div>
+              </footer>
+              <div class="cf-drawer-wrap" data-drawer-wrap aria-hidden="true">
+                <div class="cf-scrim" data-cart-close></div>
+                <aside class="cf-drawer" aria-label="Shopping cart">
+                  <header><b>Your cart</b><button class="x" data-cart-close aria-label="Close cart">×</button></header>
+                  <div class="cf-items" data-cart-items></div>
+                  <footer>
+                    <p class="form-ok" data-cart-ok>Order placed — thank you! A confirmation email is on its way.</p>
+                    <p class="cf-ship" data-ship-msg></p>
+                    <div class="cf-shipbar"><i data-ship-bar></i></div>
+                    <div class="cf-total"><span>Subtotal</span><span data-cart-total>$0.00</span></div>
+                    <button class="cf-checkout" data-checkout>Checkout</button>
+                  </footer>
+                </aside>
+              </div>
+            </div>
+          </div>
+
+          <!-- Saffron Table -->
+          <div class="site-pane" data-pane="restaurant">
+            <style>
+              .rs { background:#1d1712; color:#f2ead9; font-family:"Public Sans",system-ui,sans-serif; }
+              .rs .mini-nav { background:rgba(29,23,18,.92); border-bottom:1px solid #3a2f24; backdrop-filter:blur(6px); }
+              .rs .logo { font-family:"Playfair Display",serif; font-size:23px; font-weight:700; }
+              .rs .logo span { color:#d99a3d; }
+              .rs .links.open { background:#2a211a; border:1px solid #3a2f24; box-shadow:0 14px 34px rgba(0,0,0,.5); }
+              .rs .links button:hover { background:#2a211a; }
+              .rs .cta { background:#d99a3d; color:#241a0e; border:0; border-radius:9px; padding:11px 18px; font-weight:800; min-height:44px; }
+              .rs-hero { position:relative; }
+              .rs-hero img { width:100%; height:430px; object-fit:cover; }
+              .rs-hero .veil { position:absolute; inset:0; background:linear-gradient(rgba(20,13,7,.25), rgba(20,13,7,.82)); display:flex; align-items:flex-end; }
+              .rs-hero .veil .mwrap { padding-bottom:38px; width:100%; }
+              .rs-hero h1 { font-family:"Playfair Display",serif; font-size:clamp(34px,5.6vw,56px); font-weight:700; }
+              .rs-hero p { color:#e6d7ba; margin-top:10px; font-size:17px; max-width:52ch; }
+              .rs-btn { background:#d99a3d; color:#241a0e; border:0; border-radius:10px; padding:13px 24px; font-weight:800; min-height:48px; margin-top:20px; font-size:15.5px; }
+              .rs-sec { padding:46px 0; }
+              .rs-sec h2 { font-family:"Playfair Display",serif; font-size:clamp(25px,3.6vw,34px); margin-bottom:8px; }
+              .rs-sec .sub { color:#c9b894; max-width:58ch; }
+              .rs-about { display:grid; grid-template-columns:1fr 1fr; gap:34px; align-items:start; }
+              .rs-about p { color:#ddd0b4; margin-bottom:12px; }
+              .rs-facts { border:1px solid #3a2f24; border-radius:12px; padding:20px; background:#241c15; }
+              .rs-facts div { display:flex; justify-content:space-between; padding:9px 0; border-bottom:1px dashed #3a2f24; font-size:14.5px; }
+              .rs-facts div:last-child { border-bottom:0; }
+              .rs-facts span { color:#c9b894; }
+              .rs-tabs { display:flex; gap:8px; flex-wrap:wrap; margin:24px 0 6px; }
+              .rs-tabs button { background:transparent; color:#f2ead9; border:1.5px solid #57462f; border-radius:999px; padding:10px 20px; font-weight:700; min-height:44px; }
+              .rs-tabs button[aria-selected="true"] { background:#d99a3d; color:#241a0e; border-color:#d99a3d; }
+              .rs-menu { display:grid; grid-template-columns:1fr 1fr; gap:6px 44px; }
+              .rs-dish { padding:15px 0; border-bottom:1px dashed #3a2f24; }
+              .rs-dish .top { display:flex; align-items:baseline; gap:10px; }
+              .rs-dish h3 { font-family:"Playfair Display",serif; font-size:18.5px; }
+              .rs-dish .dots { flex:1; border-bottom:2px dotted #57462f; transform:translateY(-4px); }
+              .rs-dish .pr { font-weight:800; color:#d99a3d; }
+              .rs-dish p { color:#c9b894; font-size:14px; margin-top:3px; }
+              .rs-band { background:#d99a3d; color:#241a0e; border-radius:14px; padding:28px; display:flex; justify-content:space-between; gap:20px; align-items:center; flex-wrap:wrap; }
+              .rs-band h3 { font-family:"Playfair Display",serif; font-size:24px; }
+              .rs-band p { margin-top:4px; max-width:52ch; }
+              .rs-band .rs-btn { background:#241a0e; color:#f2ead9; margin-top:0; }
+              .rs-form { background:#241c15; border:1px solid #3a2f24; border-radius:14px; padding:24px; margin-top:22px; }
+              .rs-form .grid { display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+              .rs input, .rs select { background:#1d1712; border-color:#57462f; color:#f2ead9; }
+              .rs .form-ok { background:#22402a; color:#bfe6c8; }
+              .rs-foot { border-top:1px solid #3a2f24; padding:28px 0; color:#c9b894; font-size:14.5px; }
+              .rs-foot .row { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+              .rs-foot b { color:#f2ead9; font-family:"Playfair Display",serif; font-size:16px; }
+              @media (max-width:720px){ .rs-about{grid-template-columns:1fr;} .rs-menu{grid-template-columns:1fr;} .rs-form .grid{grid-template-columns:1fr;} .rs-hero img{height:360px;} }
+            </style>
+            <div class="mini rs">
+              <nav class="mini-nav">
+                <div class="mwrap row">
+                  <span class="logo">Saffron <span>Table</span></span>
+                  <div class="links" data-links>
+                    <button data-scroll="#rs-about">About</button>
+                    <button data-scroll="#rs-menu">Menu</button>
+                    <button data-scroll="#rs-events">Private events</button>
+                    <button class="cta" data-scroll="#rs-book">Book a table</button>
+                  </div>
+                  <button class="burger" data-burger aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                </div>
+              </nav>
+              <header class="rs-hero">
+                <div class="img-ph" role="img" aria-label="Candlelit dining room at Saffron Table with set tables and wine shelves"><span class="img-ph-mark" aria-hidden="true">ST</span><span class="img-ph-cap">Candlelit dining room at Saffron Table with set tables and wine shelves</span></div>
+                <div class="veil"><div class="mwrap">
+                  <h1>Handmade pasta, poured wine, zero hurry.</h1>
+                  <p>A family-run Italian trattoria in the heart of Leslieville, Toronto. Nonna's recipes, Ontario produce, and a room that glows.</p>
+                  <button class="rs-btn" data-scroll="#rs-book">Book a table</button>
+                </div></div>
+              </header>
+              <section class="rs-sec" id="rs-about">
+                <div class="mwrap rs-about">
+                  <div>
+                    <h2>Our story</h2>
+                    <p>The Moretti family opened Saffron Table in 2016 with twelve seats and a pasta machine brought from Bologna in a suitcase. The room has grown; the rules haven't: pasta rolled by hand every morning, sauces that take all day, and a table that's yours for the night.</p>
+                    <p>Chef Elena Moretti's cacio e pepe was named one of Toronto's essential dishes — but regulars know the real move is the Sunday ragù, served family-style.</p>
+                  </div>
+                  <div class="rs-facts">
+                    <div><span>Cuisine</span><b>Italian · Trattoria</b></div>
+                    <div><span>Address</span><b>1072 Queen St E, Toronto</b></div>
+                    <div><span>Dinner</span><b>Tue–Sun · 5 pm – 11 pm</b></div>
+                    <div><span>Brunch</span><b>Sat–Sun · 10 am – 2 pm</b></div>
+                    <div><span>Phone</span><b>(416) 555-0173</b></div>
+                  </div>
+                </div>
+              </section>
+              <section class="rs-sec" id="rs-menu" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Menu</h2>
+                  <p class="sub">A short menu, changed with the market. Prices include a warm focaccia basket for the table.</p>
+                  <div class="rs-tabs" role="tablist" aria-label="Menu sections">
+                    <button role="tab" aria-selected="true" data-menu-tab="starters">Starters</button>
+                    <button role="tab" aria-selected="false" data-menu-tab="mains">Mains</button>
+                    <button role="tab" aria-selected="false" data-menu-tab="desserts">Desserts &amp; drinks</button>
+                  </div>
+                  <div class="rs-menu" data-menu-list></div>
+                </div>
+              </section>
+              <section class="rs-sec" id="rs-events" style="padding-top:6px;">
+                <div class="mwrap">
+                  <div class="rs-band">
+                    <div>
+                      <h3>The cellar room seats 24</h3>
+                      <p>Birthdays, weddings and company dinners with a set menu from $65 per guest — and the pasta machine makes an appearance.</p>
+                    </div>
+                    <button class="rs-btn" data-scroll="#rs-book">Plan an event</button>
+                  </div>
+                </div>
+              </section>
+              <section class="rs-sec" id="rs-book" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Book a table</h2>
+                  <p class="sub">Parties of 7 or more: call us at (416) 555-0173.</p>
+                  <form class="rs-form" data-reserve-form novalidate>
+                    <div class="grid">
+                      <div class="field"><label for="rs-name">Name</label><input id="rs-name" required placeholder="Your full name" /></div>
+                      <div class="field"><label for="rs-guests">Guests</label>
+                        <select id="rs-guests"><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option></select></div>
+                      <div class="field"><label for="rs-date">Date</label><input id="rs-date" type="date" required /></div>
+                      <div class="field"><label for="rs-time">Time</label>
+                        <select id="rs-time"><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option selected>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option></select></div>
+                    </div>
+                    <p class="form-ok" data-ok></p>
+                    <button class="rs-btn" type="submit" style="margin-top:6px;">Request this table</button>
+                  </form>
+                </div>
+              </section>
+              <footer class="rs-foot">
+                <div class="mwrap row">
+                  <span><b>Saffron Table</b> · 1072 Queen St E, Toronto, ON</span>
+                  <span>ciao@saffrontable.ca · (416) 555-0173</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+
+          <!-- Brightpath Dental -->
+          <div class="site-pane" data-pane="dental">
+            <style>
+              .dn { background:#ffffff; color:#17323b; font-family:"Public Sans",system-ui,sans-serif; }
+              .dn .topbar { background:#0e6e6b; color:#eafffb; font-size:13.5px; }
+              .dn .topbar .mwrap { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding-top:8px; padding-bottom:8px; }
+              .dn .mini-nav { background:#fff; border-bottom:1px solid #dde8e7; }
+              .dn .logo { font-family:"Sora",sans-serif; font-weight:800; font-size:20px; color:#0e6e6b; letter-spacing:-.01em; }
+              .dn .logo small { display:block; font-family:"Public Sans",sans-serif; font-weight:600; font-size:11px; letter-spacing:.14em; color:#5c7a80; text-transform:uppercase; }
+              .dn .links.open { background:#fff; border:1px solid #dde8e7; box-shadow:0 14px 34px rgba(10,60,60,.14); }
+              .dn .links button:hover { background:#eef6f5; }
+              .dn .cta { background:#0e6e6b; color:#fff; border:0; border-radius:9px; padding:11px 18px; font-weight:700; min-height:44px; }
+              .dn-hero { background:#eef6f5; }
+              .dn-hero .grid { display:grid; grid-template-columns:1fr 1fr; gap:34px; align-items:center; padding:46px 0; }
+              .dn-hero h1 { font-family:"Sora",sans-serif; font-size:clamp(29px,4.4vw,44px); letter-spacing:-.02em; }
+              .dn-hero h1 span { color:#0e6e6b; }
+              .dn-hero p { color:#48666d; margin-top:14px; font-size:17px; }
+              .dn-hero img { border-radius:16px; width:100%; height:320px; object-fit:cover; }
+              .dn-badges { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+              .dn-badges span { background:#fff; border:1px solid #cfe3e0; border-radius:999px; padding:7px 13px; font-size:13px; font-weight:700; color:#0e6e6b; }
+              .dn-btn { background:#0e6e6b; color:#fff; border:0; border-radius:10px; padding:13px 22px; font-weight:700; min-height:48px; margin-top:24px; }
+              .dn-btn.ghost { background:#fff; color:#0e6e6b; border:1.5px solid #0e6e6b; margin-left:8px; }
+              .dn-sec { padding:44px 0; }
+              .dn-sec h2 { font-family:"Sora",sans-serif; font-size:clamp(24px,3.4vw,32px); letter-spacing:-.015em; margin-bottom:6px; }
+              .dn-sec .sub { color:#5c7a80; max-width:58ch; }
+              .dn-svc { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; }
+              .dn-svc .card { border:1px solid #dde8e7; border-radius:12px; padding:20px; }
+              .dn-svc .ic { width:46px; height:46px; border-radius:12px; background:#e2f2f0; display:flex; align-items:center; justify-content:center; color:#0e6e6b; margin-bottom:12px; }
+              .dn-svc h3 { font-size:16.5px; margin-bottom:5px; }
+              .dn-svc p { color:#5c7a80; font-size:14px; }
+              .dn-why { display:grid; grid-template-columns:1fr 1fr; gap:34px; align-items:center; }
+              .dn-why img { border-radius:14px; width:100%; height:290px; object-fit:cover; }
+              .dn-why ul { list-style:none; margin:16px 0 0; padding:0; }
+              .dn-why li { padding:9px 0 9px 30px; position:relative; border-bottom:1px dashed #dde8e7; font-weight:600; }
+              .dn-why li::before { content:"✓"; position:absolute; left:2px; color:#0e6e6b; font-weight:800; }
+              .dn-rev { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; }
+              .dn-rev .card { background:#f4faf9; border-radius:12px; padding:20px; }
+              .dn-rev .stars { color:#e8a20c; letter-spacing:2px; }
+              .dn-rev p { margin-top:8px; font-size:14.5px; }
+              .dn-rev b { display:block; margin-top:10px; font-size:13.5px; color:#5c7a80; }
+              .dn-faq { margin-top:22px; border-top:1px solid #dde8e7; }
+              .dn-faq details { border-bottom:1px solid #dde8e7; }
+              .dn-faq summary { cursor:pointer; font-weight:700; padding:15px 4px; font-size:15.5px; }
+              .dn-faq details p { padding:0 4px 16px; color:#48666d; font-size:14.5px; }
+              .dn-form { background:#eef6f5; border-radius:14px; padding:24px; margin-top:22px; }
+              .dn-form .grid { display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+              .dn .form-ok { background:#e2f2e4; color:#14532d; }
+              .dn-foot { background:#123c42; color:#bcd6d3; padding:30px 0; font-size:14.5px; }
+              .dn-foot .row { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+              .dn-foot b { color:#fff; font-family:"Sora",sans-serif; }
+              @media (max-width:820px){ .dn-hero .grid{grid-template-columns:1fr;} .dn-svc{grid-template-columns:1fr 1fr;} .dn-rev{grid-template-columns:1fr;} .dn-why{grid-template-columns:1fr;} }
+              @media (max-width:520px){ .dn-svc{grid-template-columns:1fr;} .dn-form .grid{grid-template-columns:1fr;} }
+            </style>
+            <div class="mini dn">
+              <div class="topbar"><div class="mwrap">
+                <span>☎ (613) 555-0126</span><span>Mon–Fri 8–6 · Sat 9–3</span><span>Direct insurance billing</span>
+              </div></div>
+              <nav class="mini-nav">
+                <div class="mwrap row">
+                  <span class="logo">Brightpath<small>Dental Clinic · Ottawa</small></span>
+                  <div class="links" data-links>
+                    <button data-scroll="#dn-services">Services</button>
+                    <button data-scroll="#dn-why">Why us</button>
+                    <button data-scroll="#dn-reviews">Reviews</button>
+                    <button data-scroll="#dn-faq">FAQ</button>
+                    <button class="cta" data-scroll="#dn-book">Book appointment</button>
+                  </div>
+                  <button class="burger" data-burger aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                </div>
+              </nav>
+              <header class="dn-hero">
+                <div class="mwrap grid">
+                  <div>
+                    <h1>Gentle dentistry for the whole family in <span>Ottawa</span>.</h1>
+                    <p>New patients welcome. Evening appointments, direct billing to most insurers, and a team that explains everything before it happens.</p>
+                    <div>
+                      <button class="dn-btn" data-scroll="#dn-book">Book an appointment</button>
+                      <button class="dn-btn ghost" data-scroll="#dn-services">Our services</button>
+                    </div>
+                    <div class="dn-badges"><span>✓ Direct billing</span><span>✓ Evening hours</span><span>✓ Free parking</span><span>✓ EN / FR</span></div>
+                  </div>
+                  <div class="img-ph" role="img" aria-label="Bright, modern treatment rooms at Brightpath Dental"><span class="img-ph-mark" aria-hidden="true">BD</span><span class="img-ph-cap">Bright, modern treatment rooms at Brightpath Dental</span></div>
+                </div>
+              </header>
+              <section class="dn-sec" id="dn-services">
+                <div class="mwrap">
+                  <h2>Services</h2>
+                  <p class="sub">Complete care under one roof — no referrals across town.</p>
+                  <div class="dn-svc">
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2 0-2.5 1-4.5 1C5 4 3.5 6 3.5 8.5c0 4 2 5 2.5 8 .3 1.9.8 4.5 2.2 4.5 1.7 0 1.3-3 3.8-3s2.1 3 3.8 3c1.4 0 1.9-2.6 2.2-4.5.5-3 2.5-4 2.5-8C20.5 6 19 4 16.5 4 14.5 4 14 3 12 3z"/></svg></div><h3>Exams &amp; cleanings</h3><p>Checkups, digital X-rays and hygiene visits every 6 months keep small problems small.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Dental implants</h3><p>Permanent, natural-looking replacements for missing teeth, planned with 3D imaging.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 15c2.5 2 5.5 3 8 3s5.5-1 8-3M4 9c2.5-2 5.5-3 8-3s5.5 1 8 3"/></svg></div><h3>Invisalign®</h3><p>Clear aligners that straighten teeth without brackets — free consultation and scan.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></div><h3>Teeth whitening</h3><p>In-office whitening up to eight shades brighter in a single 90-minute visit.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="3.4"/><path d="M5.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5"/></svg></div><h3>Kids' dentistry</h3><p>Patient, playful first visits that set children up for a lifetime of easy checkups.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4L2.8 20h18.4z"/><path d="M12 10v4.4M12 17.2v.3"/></svg></div><h3>Emergency care</h3><p>Toothache, chipped tooth, lost crown — same-day emergency slots every weekday.</p></div>
+                  </div>
+                </div>
+              </section>
+              <section class="dn-sec" id="dn-why" style="padding-top:6px;">
+                <div class="mwrap dn-why">
+                  <div class="img-ph" role="img" aria-label="Sunlit treatment suite at Brightpath Dental"><span class="img-ph-mark" aria-hidden="true">BD</span><span class="img-ph-cap">Sunlit treatment suite at Brightpath Dental</span></div>
+                  <div>
+                    <h2>Why patients choose Brightpath</h2>
+                    <ul>
+                      <li>Transparent pricing — written estimate before any treatment</li>
+                      <li>Direct billing to most Canadian insurance plans</li>
+                      <li>Sedation options for anxious patients</li>
+                      <li>Bilingual team — English &amp; French</li>
+                      <li>Evening and Saturday appointments</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+              <section class="dn-sec" id="dn-reviews" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Patient reviews</h2>
+                  <p class="sub">4.9 average from 380+ Google reviews.</p>
+                  <div class="dn-rev">
+                    <div class="card"><span class="stars">★★★★★</span><p>“First dentist who never made me feel rushed. They showed me the X-ray and explained every option.”</p><b>— Marianne D., Nepean</b></div>
+                    <div class="card"><span class="stars">★★★★★</span><p>“Booked online at 9 pm, in the chair at 8 am with a cracked molar. Fixed the same visit.”</p><b>— Jordan K., Barrhaven</b></div>
+                    <div class="card"><span class="stars">★★★★★</span><p>“My daughter asks when her next cleaning is. That says everything.”</p><b>— Aisha R., Kanata</b></div>
+                  </div>
+                </div>
+              </section>
+              <section class="dn-sec" id="dn-faq" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Common questions</h2>
+                  <div class="dn-faq">
+                    <details><summary>Are you accepting new patients?</summary><p>Yes — new patients of all ages are welcome, and we can usually offer a first appointment within the same week.</p></details>
+                    <details><summary>Do you bill my insurance directly?</summary><p>We bill most major Canadian insurers directly, so you only pay the portion your plan doesn't cover.</p></details>
+                    <details><summary>What should I do about a toothache after hours?</summary><p>Call our main number and follow the prompts for the on-call dentist. For swelling or trauma, go to your nearest emergency department.</p></details>
+                    <details><summary>Where do I park?</summary><p>Free patient parking is available behind the clinic, and we're a 4-minute walk from Billings Bridge station.</p></details>
+                  </div>
+                </div>
+              </section>
+              <section class="dn-sec" id="dn-book" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Request an appointment</h2>
+                  <p class="sub">We confirm by phone within one business hour.</p>
+                  <form class="dn-form" data-appt-form novalidate>
+                    <div class="grid">
+                      <div class="field"><label for="dn-name">Full name</label><input id="dn-name" required placeholder="Your full name" /></div>
+                      <div class="field"><label for="dn-phone">Phone</label><input id="dn-phone" type="tel" required placeholder="(613) 555-0000" /></div>
+                      <div class="field"><label for="dn-service">Service</label>
+                        <select id="dn-service"><option>Exam &amp; cleaning</option><option>Tooth pain / emergency</option><option>Invisalign consultation</option><option>Implants consultation</option><option>Whitening</option><option>Kids' visit</option></select></div>
+                      <div class="field"><label for="dn-date">Preferred date</label><input id="dn-date" type="date" required /></div>
+                    </div>
+                    <p class="form-ok" data-ok></p>
+                    <button class="dn-btn" type="submit" style="margin-top:4px;">Request appointment</button>
+                  </form>
+                </div>
+              </section>
+              <footer class="dn-foot">
+                <div class="mwrap row">
+                  <span><b>Brightpath Dental</b> · 1280 Bank St, Ottawa, ON</span>
+                  <span>(613) 555-0126 · smile@brightpathdental.ca</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+
+          <!-- Lumen Hair Studio -->
+          <div class="site-pane" data-pane="salon">
+            <style>
+              .sl { background:#fbf8f5; color:#33241d; font-family:"Public Sans",system-ui,sans-serif; }
+              .sl .mini-nav { background:rgba(251,248,245,.94); border-bottom:1px solid #eadfd2; backdrop-filter:blur(6px); }
+              .sl .logo { font-family:"Playfair Display",serif; font-size:23px; font-weight:700; letter-spacing:.01em; }
+              .sl .logo span { color:#a15c3b; }
+              .sl .links.open { background:#fff; border:1px solid #eadfd2; box-shadow:0 14px 34px rgba(80,45,20,.15); }
+              .sl .links button:hover { background:#f4ebe1; }
+              .sl .cta { background:#33241d; color:#fbf8f5; border:0; border-radius:9px; padding:11px 18px; font-weight:700; min-height:44px; }
+              .sl-hero { display:grid; grid-template-columns:1fr 1.1fr; }
+              .sl-hero .txt { padding:52px 26px 52px 22px; display:flex; flex-direction:column; justify-content:center; }
+              .sl-hero h1 { font-family:"Playfair Display",serif; font-size:clamp(32px,4.6vw,48px); font-weight:600; }
+              .sl-hero h1 em { color:#a15c3b; }
+              .sl-hero p { color:#7a6558; margin-top:14px; font-size:17px; max-width:42ch; }
+              .sl-btn { background:#a15c3b; color:#fff; border:0; border-radius:10px; padding:13px 24px; font-weight:700; min-height:48px; align-self:flex-start; margin-top:24px; font-size:15.5px; }
+              .sl-hero .img img { width:100%; height:100%; min-height:330px; object-fit:cover; }
+              .sl-sec { padding:44px 0; }
+              .sl-sec h2 { font-family:"Playfair Display",serif; font-size:clamp(25px,3.4vw,34px); font-weight:600; margin-bottom:6px; }
+              .sl-sec .sub { color:#7a6558; max-width:56ch; }
+              .sl-prices { display:grid; grid-template-columns:1fr 1fr; gap:4px 48px; margin-top:22px; }
+              .sl-price { display:flex; align-items:baseline; gap:10px; padding:13px 0; border-bottom:1px dashed #e0d0bf; }
+              .sl-price h3 { font-size:16px; font-weight:700; }
+              .sl-price small { display:block; color:#7a6558; font-weight:400; font-size:13px; }
+              .sl-price .dots { flex:1; border-bottom:2px dotted #d8c3ab; transform:translateY(-4px); }
+              .sl-price .pr { font-weight:800; color:#a15c3b; white-space:nowrap; }
+              .sl-team { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; }
+              .sl-member { background:#fff; border:1px solid #eadfd2; border-radius:14px; padding:22px; text-align:center; }
+              .sl-member .mono { width:64px; height:64px; border-radius:50%; margin:0 auto 12px; display:flex; align-items:center; justify-content:center; font-family:"Playfair Display",serif; font-size:23px; font-weight:700; color:#fff; }
+              .sl-member h3 { font-family:"Playfair Display",serif; font-size:19px; }
+              .sl-member p { color:#7a6558; font-size:14px; margin-top:4px; }
+              .sl-book { background:#33241d; color:#f3e9df; border-radius:16px; padding:28px; margin-top:24px; }
+              .sl-book h3 { font-family:"Playfair Display",serif; font-size:23px; margin-bottom:4px; }
+              .sl-book .sub2 { color:#cbb59f; font-size:14.5px; }
+              .sl-steps { display:grid; grid-template-columns:1fr 1fr; gap:0 18px; margin-top:18px; }
+              .sl-book label { color:#e8d9c6; }
+              .sl-book select, .sl-book input { background:#463329; border-color:#5f4636; color:#fff; }
+              .sl-times { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+              .sl-times button { background:#463329; color:#f3e9df; border:1.5px solid #5f4636; border-radius:999px; padding:9px 16px; font-weight:700; min-height:42px; }
+              .sl-times button[aria-pressed="true"] { background:#a15c3b; border-color:#a15c3b; color:#fff; }
+              .sl-book .form-ok { background:#22402a; color:#bfe6c8; margin-top:16px; }
+              .sl-confirm-btn { background:#a15c3b; color:#fff; border:0; border-radius:10px; padding:13px 24px; font-weight:800; min-height:48px; margin-top:18px; font-size:15.5px; }
+              .sl-quote { text-align:center; padding:6px 0 2px; }
+              .sl-quote p { font-family:"Playfair Display",serif; font-style:italic; font-size:clamp(19px,2.6vw,25px); max-width:44ch; margin:0 auto; }
+              .sl-quote b { display:block; margin-top:12px; font-family:"Public Sans",sans-serif; font-style:normal; font-size:14px; color:#7a6558; }
+              .sl-foot { background:#241811; color:#cbb59f; padding:30px 0; font-size:14.5px; }
+              .sl-foot .row { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+              .sl-foot b { color:#fff; font-family:"Playfair Display",serif; font-size:16px; }
+              @media (max-width:820px){ .sl-hero{grid-template-columns:1fr;} .sl-hero .img{order:-1;} .sl-hero .img img{min-height:230px; max-height:280px;} .sl-prices{grid-template-columns:1fr;} .sl-team{grid-template-columns:1fr;} .sl-steps{grid-template-columns:1fr;} }
+            </style>
+            <div class="mini sl">
+              <nav class="mini-nav">
+                <div class="mwrap row">
+                  <span class="logo">Lumen <span>Hair Studio</span></span>
+                  <div class="links" data-links>
+                    <button data-scroll="#sl-services">Services</button>
+                    <button data-scroll="#sl-team">Stylists</button>
+                    <button data-scroll="#sl-reviews">Reviews</button>
+                    <button class="cta" data-scroll="#sl-book">Book now</button>
+                  </div>
+                  <button class="burger" data-burger aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                </div>
+              </nav>
+              <header class="sl-hero">
+                <div class="txt">
+                  <h1>Hair that looks like <em>you, on your best day.</em></h1>
+                  <p>A light-filled studio in Westboro, Ottawa — precision cuts, lived-in colour and stylists who actually listen first.</p>
+                  <button class="sl-btn" data-scroll="#sl-book">Book an appointment</button>
+                </div>
+                <div class="img"><div class="img-ph" role="img" aria-label="Stylist finishing a client&#x27;s hair at Lumen Hair Studio"><span class="img-ph-mark" aria-hidden="true">LH</span><span class="img-ph-cap">Stylist finishing a client&#x27;s hair at Lumen Hair Studio</span></div></div>
+              </header>
+              <section class="sl-sec" id="sl-services">
+                <div class="mwrap">
+                  <h2>Services &amp; prices</h2>
+                  <p class="sub">Every appointment starts with a consultation and ends with a styling lesson for home. Prices in CAD.</p>
+                  <div class="sl-prices">
+                    <div class="sl-price"><div><h3>Cut &amp; finish</h3><small>60 min · wash, cut, blowout</small></div><span class="dots"></span><span class="pr">$78</span></div>
+                    <div class="sl-price"><div><h3>Cut — short / barber</h3><small>40 min · clipper &amp; scissor work</small></div><span class="dots"></span><span class="pr">$52</span></div>
+                    <div class="sl-price"><div><h3>Full colour</h3><small>2 hrs · single-process, gloss included</small></div><span class="dots"></span><span class="pr">$135+</span></div>
+                    <div class="sl-price"><div><h3>Balayage / highlights</h3><small>2.5–3 hrs · toner included</small></div><span class="dots"></span><span class="pr">$210+</span></div>
+                    <div class="sl-price"><div><h3>Blowout &amp; styling</h3><small>45 min · events &amp; photos</small></div><span class="dots"></span><span class="pr">$55</span></div>
+                    <div class="sl-price"><div><h3>Repair treatment</h3><small>30 min · bond-building add-on</small></div><span class="dots"></span><span class="pr">$40</span></div>
+                  </div>
+                </div>
+              </section>
+              <section class="sl-sec" id="sl-team" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Meet the stylists</h2>
+                  <div class="sl-team">
+                    <div class="sl-member"><div class="mono" style="background:#a15c3b;">MR</div><h3>Maya Rahal</h3><p>Owner · Colour specialist<br />12 yrs · balayage &amp; blondes</p></div>
+                    <div class="sl-member"><div class="mono" style="background:#5c6e46;">JT</div><h3>Jonas Tremblay</h3><p>Senior stylist · Precision cuts<br />9 yrs · curly-hair certified</p></div>
+                    <div class="sl-member"><div class="mono" style="background:#7a4a63;">SK</div><h3>Sofia Kim</h3><p>Stylist · Styling &amp; updos<br />5 yrs · bridal parties</p></div>
+                  </div>
+                </div>
+              </section>
+              <section class="sl-sec" id="sl-book" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Book in under a minute</h2>
+                  <p class="sub">Pick a service, stylist, day and time — we confirm instantly.</p>
+                  <form class="sl-book" data-salon-form novalidate>
+                    <h3>Your appointment</h3>
+                    <p class="sub2">Free cancellation up to 12 hours before.</p>
+                    <div class="sl-steps">
+                      <div class="field"><label for="sl-service">1 · Service</label>
+                        <select id="sl-service"><option>Cut &amp; finish — $78</option><option>Cut — short / barber — $52</option><option>Full colour — $135+</option><option>Balayage / highlights — $210+</option><option>Blowout &amp; styling — $55</option><option>Repair treatment — $40</option></select></div>
+                      <div class="field"><label for="sl-stylist">2 · Stylist</label>
+                        <select id="sl-stylist"><option>No preference</option><option>Maya Rahal</option><option>Jonas Tremblay</option><option>Sofia Kim</option></select></div>
+                      <div class="field"><label for="sl-date">3 · Date</label><input id="sl-date" type="date" required /></div>
+                      <div class="field"><label>4 · Time</label>
+                        <div class="sl-times" data-times>
+                          <button type="button" aria-pressed="false">9:00 AM</button>
+                          <button type="button" aria-pressed="false">10:30 AM</button>
+                          <button type="button" aria-pressed="true">12:00 PM</button>
+                          <button type="button" aria-pressed="false">2:00 PM</button>
+                          <button type="button" aria-pressed="false">3:30 PM</button>
+                          <button type="button" aria-pressed="false">5:00 PM</button>
+                        </div></div>
+                      <div class="field"><label for="sl-name">Your name</label><input id="sl-name" required placeholder="Full name" /></div>
+                      <div class="field"><label for="sl-phone">Phone</label><input id="sl-phone" type="tel" required placeholder="(613) 555-0000" /></div>
+                    </div>
+                    <p class="form-ok" data-ok></p>
+                    <button class="sl-confirm-btn" type="submit">Confirm booking</button>
+                  </form>
+                </div>
+              </section>
+              <section class="sl-sec" id="sl-reviews" style="padding-top:6px;">
+                <div class="mwrap sl-quote">
+                  <p>“Maya is the first stylist who talked me out of a cut that wouldn't suit me — and into the best haircut I've ever had.”</p>
+                  <b>— Hannah W., Westboro · Google review, 5 stars</b>
+                </div>
+              </section>
+              <footer class="sl-foot">
+                <div class="mwrap row">
+                  <span><b>Lumen Hair Studio</b> · 342 Richmond Rd, Ottawa, ON</span>
+                  <span>Tue–Sat 9–7 · (613) 555-0164</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+
+          <!-- Hartwell Legal -->
+          <div class="site-pane" data-pane="legal">
+            <style>
+              .lg { background:#f7f5f0; color:#1e2a38; font-family:"Public Sans",system-ui,sans-serif; }
+              .lg .mini-nav { background:#16222e; color:#e9e4d8; }
+              .lg .logo { font-family:"Playfair Display",serif; font-size:21px; font-weight:700; letter-spacing:.02em; }
+              .lg .logo span { color:#c2a15c; }
+              .lg .links button { color:#e9e4d8; }
+              .lg .links button:hover { background:#22303e; }
+              .lg .links.open { background:#1d2c3a; border:1px solid #31424f; box-shadow:0 14px 34px rgba(0,0,0,.35); }
+              .lg .cta { background:#c2a15c; color:#16222e; border:0; border-radius:8px; padding:11px 18px; font-weight:800; min-height:44px; }
+              .lg-hero { background:#16222e; color:#f0ead9; }
+              .lg-hero .grid { display:grid; grid-template-columns:1.05fr 1fr; gap:34px; align-items:center; padding:48px 0; }
+              .lg-hero h1 { font-family:"Playfair Display",serif; font-size:clamp(29px,4.4vw,44px); font-weight:600; }
+              .lg-hero h1 span { color:#c2a15c; }
+              .lg-hero p { color:#c4ccd4; margin-top:14px; font-size:17px; }
+              .lg-hero img { border-radius:10px; width:100%; height:310px; object-fit:cover; }
+              .lg-btn { background:#c2a15c; color:#16222e; border:0; border-radius:8px; padding:13px 22px; font-weight:800; min-height:48px; margin-top:24px; }
+              .lg-stats { background:#c2a15c; color:#16222e; }
+              .lg-stats .mwrap { display:flex; gap:36px; flex-wrap:wrap; padding-top:18px; padding-bottom:18px; }
+              .lg-stats b { font-family:"Playfair Display",serif; font-size:25px; display:block; }
+              .lg-stats span { font-size:13px; font-weight:600; }
+              .lg-sec { padding:44px 0; }
+              .lg-sec h2 { font-family:"Playfair Display",serif; font-size:clamp(24px,3.4vw,32px); font-weight:600; margin-bottom:6px; }
+              .lg-sec .sub { color:#5a6a78; max-width:58ch; }
+              .lg-areas { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:24px; }
+              .lg-area { background:#fff; border:1px solid #e2ddd0; border-top:3px solid #c2a15c; border-radius:8px; padding:20px; }
+              .lg-area h3 { font-family:"Playfair Display",serif; font-size:19px; margin-bottom:6px; }
+              .lg-area p { color:#5a6a78; font-size:14.5px; }
+              .lg-team { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; }
+              .lg-lawyer { background:#fff; border:1px solid #e2ddd0; border-radius:8px; padding:20px; }
+              .lg-lawyer .mono { width:54px; height:54px; border-radius:50%; background:#16222e; color:#c2a15c; display:flex; align-items:center; justify-content:center; font-family:"Playfair Display",serif; font-weight:700; font-size:19px; margin-bottom:12px; }
+              .lg-lawyer h3 { font-size:16.5px; }
+              .lg-lawyer p { color:#5a6a78; font-size:14px; margin-top:4px; }
+              .lg-form { background:#16222e; color:#e9e4d8; border-radius:12px; padding:26px; margin-top:22px; }
+              .lg-form .grid { display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+              .lg-form label { color:#d8d2c2; }
+              .lg-form input, .lg-form select, .lg-form textarea { background:#1f3040; border-color:#31424f; color:#fff; }
+              .lg-form .form-ok { background:#22402a; color:#bfe6c8; }
+              .lg-submit { background:#c2a15c; color:#16222e; border:0; border-radius:8px; padding:13px 24px; font-weight:800; min-height:48px; margin-top:6px; }
+              .lg-foot { background:#101922; color:#93a3b1; padding:28px 0; font-size:14px; }
+              .lg-foot .row { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+              .lg-foot b { color:#e9e4d8; font-family:"Playfair Display",serif; font-size:16px; }
+              @media (max-width:820px){ .lg-hero .grid{grid-template-columns:1fr;} .lg-areas{grid-template-columns:1fr;} .lg-team{grid-template-columns:1fr;} .lg-form .grid{grid-template-columns:1fr;} }
+            </style>
+            <div class="mini lg">
+              <nav class="mini-nav">
+                <div class="mwrap row">
+                  <span class="logo">Hartwell <span>Legal</span></span>
+                  <div class="links" data-links>
+                    <button data-scroll="#lg-areas">Practice areas</button>
+                    <button data-scroll="#lg-team">Our lawyers</button>
+                    <button data-scroll="#lg-contact">Contact</button>
+                    <button class="cta" data-scroll="#lg-contact">Free consultation</button>
+                  </div>
+                  <button class="burger" data-burger aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                </div>
+              </nav>
+              <header class="lg-hero">
+                <div class="mwrap grid">
+                  <div>
+                    <h1>Clear legal advice for life's <span>biggest decisions.</span></h1>
+                    <p>A downtown Toronto law firm for families and small businesses — real estate, wills, family and corporate law, explained in plain language.</p>
+                    <button class="lg-btn" data-scroll="#lg-contact">Book a free consultation</button>
+                  </div>
+                  <div class="img-ph" role="img" aria-label="Hartwell Legal lawyers reviewing a contract with a client"><span class="img-ph-mark" aria-hidden="true">HL</span><span class="img-ph-cap">Hartwell Legal lawyers reviewing a contract with a client</span></div>
+                </div>
+              </header>
+              <div class="lg-stats"><div class="mwrap">
+                <div><b>27 yrs</b><span>Practising in Ontario</span></div>
+                <div><b>4,800+</b><span>Files closed</span></div>
+                <div><b>9</b><span>Lawyers &amp; clerks</span></div>
+                <div><b>24 hrs</b><span>Consultation response</span></div>
+              </div></div>
+              <section class="lg-sec" id="lg-areas">
+                <div class="mwrap">
+                  <h2>Practice areas</h2>
+                  <p class="sub">Fixed-fee quotes for most matters — you'll know the cost before we start.</p>
+                  <div class="lg-areas">
+                    <div class="lg-area"><h3>Real estate law</h3><p>Purchases, sales and refinancing across the GTA, with same-week closings and remote signing.</p></div>
+                    <div class="lg-area"><h3>Wills &amp; estates</h3><p>Wills, powers of attorney and estate administration that protect your family and your wishes.</p></div>
+                    <div class="lg-area"><h3>Family law</h3><p>Separation agreements, parenting plans and support — negotiated calmly wherever possible.</p></div>
+                    <div class="lg-area"><h3>Business &amp; corporate</h3><p>Incorporation, contracts and shareholder agreements for Ontario small businesses.</p></div>
+                  </div>
+                </div>
+              </section>
+              <section class="lg-sec" id="lg-team" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Our lawyers</h2>
+                  <div class="lg-team">
+                    <div class="lg-lawyer"><div class="mono">EH</div><h3>Eleanor Hartwell</h3><p>Managing partner · Real estate &amp; estates<br />Called to the Ontario Bar, 1998</p></div>
+                    <div class="lg-lawyer"><div class="mono">DO</div><h3>David Okafor</h3><p>Partner · Family law<br />Called to the Ontario Bar, 2009</p></div>
+                    <div class="lg-lawyer"><div class="mono">RN</div><h3>Rania Nasser</h3><p>Associate · Corporate law<br />Called to the Ontario Bar, 2017 · EN / FR / AR</p></div>
+                  </div>
+                </div>
+              </section>
+              <section class="lg-sec" id="lg-contact" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Request a free consultation</h2>
+                  <p class="sub">A 20-minute call with a lawyer — no obligation, no jargon.</p>
+                  <form class="lg-form" data-contact-form novalidate>
+                    <div class="grid">
+                      <div class="field"><label for="lg-name">Full name</label><input id="lg-name" required placeholder="Your full name" /></div>
+                      <div class="field"><label for="lg-email">Email</label><input id="lg-email" type="email" required placeholder="you@email.ca" /></div>
+                      <div class="field"><label for="lg-area">Matter</label>
+                        <select id="lg-area"><option>Real estate</option><option>Wills &amp; estates</option><option>Family law</option><option>Business &amp; corporate</option><option>Something else</option></select></div>
+                      <div class="field"><label for="lg-phone">Phone (optional)</label><input id="lg-phone" type="tel" placeholder="(416) 555-0000" /></div>
+                    </div>
+                    <div class="field"><label for="lg-msg">Briefly, what do you need help with?</label><textarea id="lg-msg" rows="3" required placeholder="e.g. Buying our first home, closing in June…"></textarea></div>
+                    <p class="form-ok" data-ok>Request received — a lawyer will reply within one business day to schedule your consultation.</p>
+                    <button class="lg-submit" type="submit">Request consultation</button>
+                  </form>
+                </div>
+              </section>
+              <footer class="lg-foot">
+                <div class="mwrap row">
+                  <span><b>Hartwell Legal LLP</b> · 120 Adelaide St W, Suite 2400, Toronto, ON</span>
+                  <span>(416) 555-0192 · contact@hartwelllegal.ca</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+
+          </div><!-- /stage-view -->
         </div>
+      </section>
 
-        <div class="card">
-          <h3 style="margin:0 0 6px;">Landing Page</h3>
-          <p class="muted" style="margin:0;">
-            A clean landing page focused on conversion and performance.
-          </p>
-          <a class="btn" href="#" onclick="alert('Next step: we will add your real landing page.'); return false;">View</a>
+      <!-- ================= SKILLS ================= -->
+      <section class="map-sec">
+        <h2>Skills &amp; expertise</h2>
+        <p class="sec-sub">The tools and platforms I work with — and where you'll see each one in the projects above.</p>
+        <div class="map-grid">
+          <div class="map-item"><h3>HTML / CSS / JavaScript</h3><p>Semantic markup, modern responsive layout, mobile navigation and form validation — hand-coded, as in Northbeam Studio.</p></div>
+          <div class="map-item"><h3>WordPress + Elementor</h3><p>Flexible Elementor builds with hero, services, reviews, FAQ and call-to-action sections clients can update themselves — Brightpath Dental &amp; Hartwell Legal.</p></div>
+          <div class="map-item"><h3>WooCommerce</h3><p>Product catalogues, cart and checkout flows, shipping thresholds and order confirmations — Ember &amp; Oak.</p></div>
+          <div class="map-item"><h3>React</h3><p>Reusable components and state management with the React Context API — interactive store, cart and booking flows.</p></div>
+          <div class="map-item"><h3>Forms &amp; booking systems</h3><p>Contact forms, checkout, table reservations, appointment requests and multi-step booking flows.</p></div>
+          <div class="map-item"><h3>Responsive design</h3><p>Every project is designed mobile-first — navigation, grids and forms reflow cleanly to a single column on phones.</p></div>
         </div>
-      </div>
-      <p class="small muted" style="margin-top:14px;">
-        (Next: we’ll replace the “View” buttons with real links to your projects.)
-      </p>
-    </div>
-  </section>
+      </section>
 
-  <section id="contact">
-    <div class="wrap">
-      <h2>Contact</h2>
-      <p class="muted" style="margin:0 0 10px;">
-        Email me and I’ll respond quickly.
-      </p>
-      <a class="btn" href="mailto:maryam.mohammadrezaei2@gmail.com">maryam.mohammadrezaei2@gmail.com</a>
-      <p class="small muted" style="margin-top:10px;">
-        Add: LinkedIn • GitHub
-      </p>
-    </div>
-  </section>
+      <section class="notes-sec">
+        <div class="notes-card">
+          <h3>Get in touch</h3>
+          <ul>
+            <li>I'm available for junior front-end and web developer roles in Toronto and Ottawa, and for freelance website projects for local businesses.</li>
+            <li>My core stack is HTML, CSS and JavaScript, with React and Tailwind CSS, and WordPress, Elementor and WooCommerce for client sites that need to be easy to manage.</li>
+            <li>Email me at <a href="mailto:maryam.mohammadrezaei2@gmail.com">maryam.mohammadrezaei2@gmail.com</a> or see my code on <a href="https://github.com/maryammohammadrezaei2">GitHub</a>.</li>
+            <li>If you're hiring or planning a website, I'd be happy to walk you through any of the projects above in detail.</li>
+          </ul>
+        </div>
+      </section>
 
-  <footer>
-    <div class="wrap small">
-      © <span id="y"></span> Maryam • Built with GitHub Pages
-    </div>
-  </footer>
+      <footer class="hub-foot">
+        <p>© 2026 Maryam Mohammadrezaei — Ottawa, Canada</p>
+      </footer>
+    </main>
 
-  <script>
-    document.getElementById("y").textContent = new Date().getFullYear();
-  </script>
-</body>
+    <script>
+      (function () {
+        "use strict";
+        var SITES = {
+          agency:    { url: "https://northbeamstudio.ca",    note: "Northbeam Studio — agency website · HTML5 · CSS3 · JavaScript" },
+          coffee:    { url: "https://emberandoak.ca/shop",   note: "Ember & Oak — e-commerce · WooCommerce · WordPress" },
+          restaurant:{ url: "https://saffrontable.ca",       note: "Saffron Table — restaurant website · Wix" },
+          dental:    { url: "https://brightpathdental.ca",   note: "Brightpath Dental — clinic website · WordPress · Elementor" },
+          salon:     { url: "https://lumenhairstudio.ca",    note: "Lumen Hair Studio — salon website · Online booking" },
+          legal:     { url: "https://hartwelllegal.ca",      note: "Hartwell Legal — corporate website · WordPress · Elementor" }
+        };
+        var urlbar = document.getElementById("urlbar");
+        var note = document.getElementById("stage-note");
+        var view = document.getElementById("stage-view");
+        var tabs = Array.prototype.slice.call(document.querySelectorAll(".stage-tabs [data-site]"));
+
+        function activate(key, scroll) {
+          tabs.forEach(function (t) { t.setAttribute("aria-selected", t.getAttribute("data-site") === key ? "true" : "false"); });
+          document.querySelectorAll(".site-pane").forEach(function (p) {
+            p.classList.toggle("active", p.getAttribute("data-pane") === key);
+          });
+          if (SITES[key]) { urlbar.textContent = SITES[key].url; note.textContent = SITES[key].note; }
+          view.scrollTop = 0;
+          if (scroll) document.getElementById("stage").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        tabs.forEach(function (t) { t.addEventListener("click", function () { activate(t.getAttribute("data-site"), false); }); });
+        document.querySelectorAll("[data-open-site]").forEach(function (b) {
+          b.addEventListener("click", function () { activate(b.getAttribute("data-open-site"), true); });
+        });
+
+        /* ---- project helpers ---- */
+        document.querySelectorAll(".site-pane").forEach(function (pane) {
+          pane.querySelectorAll("[data-scroll]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              var target = pane.querySelector(btn.getAttribute("data-scroll"));
+              if (target) {
+                var top = target.getBoundingClientRect().top - view.getBoundingClientRect().top + view.scrollTop - 70;
+                view.scrollTo({ top: top, behavior: "smooth" });
+              }
+              var links = pane.querySelector("[data-links]");
+              if (links) links.classList.remove("open");
+            });
+          });
+          var burger = pane.querySelector("[data-burger]");
+          var links = pane.querySelector("[data-links]");
+          if (burger && links) burger.addEventListener("click", function () { links.classList.toggle("open"); });
+        });
+
+        function fmtDate(iso) {
+          if (!iso) return "";
+          var d = new Date(iso + "T12:00:00");
+          return d.toLocaleDateString("en-CA", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+        }
+        function wireForm(form, buildMsg) {
+          if (!form) return;
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            if (!form.checkValidity()) { form.reportValidity(); return; }
+            var ok = form.querySelector("[data-ok]");
+            if (ok) { ok.textContent = buildMsg(form); ok.classList.add("show"); ok.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+          });
+        }
+        document.querySelectorAll("[data-contact-form]").forEach(function (f) {
+          wireForm(f, function () { return f.querySelector("[data-ok]").textContent || "Thank you — expect a reply shortly."; });
+        });
+
+        /* ---- restaurant menu tabs ---- */
+        var MENU = {
+          starters: [
+            ["Burrata & grilled peach", "Creamy burrata, basil oil, aged balsamic, sourdough crisp.", 19],
+            ["Beef carpaccio", "Hand-cut fillet, capers, lemon, shaved Parmigiano.", 21],
+            ["Arancini al tartufo", "Crisp risotto balls, black truffle, fontina heart.", 16],
+            ["Grilled octopus", "'Nduja butter, fingerling potatoes, salsa verde.", 23],
+            ["Little gem Caesar", "White anchovy, garlic crumb, Pecorino Romano.", 15],
+            ["Soup of the day", "Ask your server — always vegetarian, always with focaccia.", 12]
+          ],
+          mains: [
+            ["Cacio e pepe", "Hand-cut tonnarelli, black pepper, Pecorino Romano. The famous one.", 24],
+            ["Sunday ragù", "Slow beef & pork ragù, fresh pappardelle, Parmigiano.", 29],
+            ["Osso buco", "Braised veal shank, saffron risotto, gremolata.", 42],
+            ["Branzino al forno", "Whole sea bass, fennel, Castelvetrano olives, lemon.", 38],
+            ["Wood-fired margherita", "San Marzano tomato, fior di latte, basil from the patio garden.", 19],
+            ["Eggplant parmigiana", "Layered eggplant, smoked scamorza, basil — vegetarian favourite.", 25]
+          ],
+          desserts: [
+            ["Tiramisù classico", "Espresso-soaked savoiardi, mascarpone, cocoa.", 13],
+            ["Olive oil cake", "Candied orange, whipped ricotta, pistachio.", 12],
+            ["Affogato", "Vanilla gelato drowned in a double espresso.", 9],
+            ["Negroni", "Gin, Campari, sweet vermouth, orange oils.", 17],
+            ["Chianti Classico DOCG", "Glass of our house Tuscan red — ask about the bottle list.", 16],
+            ["San Pellegrino & sodas", "Limonata, aranciata, or a zero-proof spritz.", 6]
+          ]
+        };
+        var menuList = document.querySelector("[data-menu-list]");
+        function renderMenu(key) {
+          if (!menuList) return;
+          menuList.innerHTML = MENU[key].map(function (d) {
+            return '<div class="rs-dish"><div class="top"><h3>' + d[0] + '</h3><span class="dots"></span><span class="pr">$' + d[2] + '</span></div><p>' + d[1] + '</p></div>';
+          }).join("");
+        }
+        renderMenu("starters");
+        document.querySelectorAll("[data-menu-tab]").forEach(function (t) {
+          t.addEventListener("click", function () {
+            document.querySelectorAll("[data-menu-tab]").forEach(function (x) { x.setAttribute("aria-selected", "false"); });
+            t.setAttribute("aria-selected", "true");
+            renderMenu(t.getAttribute("data-menu-tab"));
+          });
+        });
+        wireForm(document.querySelector("[data-reserve-form]"), function (f) {
+          var name = f.querySelector("#rs-name").value.trim();
+          var guests = f.querySelector("#rs-guests").value;
+          var date = fmtDate(f.querySelector("#rs-date").value);
+          var time = f.querySelector("#rs-time").value;
+          return "Grazie, " + name + "! Your table for " + guests + " is requested for " + date + " at " + time + ". A confirmation text is on its way.";
+        });
+
+        /* ---- dental appointment ---- */
+        wireForm(document.querySelector("[data-appt-form]"), function (f) {
+          var name = f.querySelector("#dn-name").value.trim();
+          var svc = f.querySelector("#dn-service").value;
+          var date = fmtDate(f.querySelector("#dn-date").value);
+          return "Thank you, " + name + ". Your request for " + svc.toLowerCase() + " on " + date + " is in — a confirmation call follows within one business hour.";
+        });
+
+        /* ---- salon booking ---- */
+        var salonForm = document.querySelector("[data-salon-form]");
+        var chosenTime = "12:00 PM";
+        document.querySelectorAll("[data-times] button").forEach(function (b) {
+          b.addEventListener("click", function () {
+            document.querySelectorAll("[data-times] button").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+            b.setAttribute("aria-pressed", "true");
+            chosenTime = b.textContent.trim();
+          });
+        });
+        wireForm(salonForm, function (f) {
+          var name = f.querySelector("#sl-name").value.trim();
+          var svc = f.querySelector("#sl-service").value.split(" — ")[0];
+          var stylist = f.querySelector("#sl-stylist").value;
+          var date = fmtDate(f.querySelector("#sl-date").value);
+          return "Booked! " + name + ", your " + svc + (stylist !== "No preference" ? " with " + stylist : "") + " is set for " + date + " at " + chosenTime + ". A reminder text will arrive the day before.";
+        });
+
+        /* ---- coffee shop + cart ---- */
+        var PRODUCTS = [
+          { id: "yirgacheffe", name: "Ethiopia Yirgacheffe", notes: "Jasmine, bergamot, stone fruit. Washed process, roasted light.", price: 24, roast: "Light roast", color: "#c98a3d" },
+          { id: "huila", name: "Colombia Huila", notes: "Caramel, red apple, cocoa nib. Our most versatile espresso.", price: 21, roast: "Medium roast", color: "#8a5a33" },
+          { id: "midnight", name: "Midnight Ember Blend", notes: "Dark chocolate, molasses, smoke. Built for drip and French press.", price: 19, roast: "Dark roast", color: "#4a2e1c" },
+          { id: "antigua", name: "Guatemala Antigua", notes: "Toffee, orange zest, warm spice from volcanic soil.", price: 22, roast: "Medium roast", color: "#a06a35" },
+          { id: "kona", name: "Kenya AA Nyeri", notes: "Blackcurrant, grapefruit, brown sugar. Bright and juicy.", price: 26, roast: "Light roast", color: "#b3762e" },
+          { id: "decaf", name: "Swiss Water® Decaf", notes: "Hazelnut, milk chocolate, zero caffeine jitters. All the ritual.", price: 20, roast: "Medium roast", color: "#6e4f30" }
+        ];
+        function bagSVG(color) {
+          return '<svg width="72" height="86" viewBox="0 0 72 86" aria-hidden="true"><path d="M14 14 L58 14 L62 82 L10 82 Z" fill="' + color + '"/><rect x="14" y="6" width="44" height="9" rx="3" fill="' + color + '" stroke="rgba(0,0,0,.18)"/><rect x="22" y="34" width="28" height="22" rx="3" fill="#faf6f0"/><ellipse cx="36" cy="45" rx="6" ry="8" fill="' + color + '"/><path d="M36 38 C33 42 33 48 36 52" stroke="#faf6f0" stroke-width="2" fill="none"/></svg>';
+        }
+        var grid = document.querySelector("[data-products]");
+        var cart = {};
+        if (grid) {
+          grid.innerHTML = PRODUCTS.map(function (p) {
+            return '<article class="cf-prod"><div class="bag" style="background:' + p.color + '22;">' + bagSVG(p.color) + '</div>' +
+              '<div class="info"><span class="roast">' + p.roast + '</span><h3>' + p.name + '</h3><p class="notes">' + p.notes + '</p>' +
+              '<div class="meta"><span class="price">$' + p.price.toFixed(2) + '</span><button class="cf-add" data-add="' + p.id + '">Add to cart</button></div></div></article>';
+          }).join("");
+        }
+        var drawerWrap = document.querySelector("[data-drawer-wrap]");
+        var itemsEl = document.querySelector("[data-cart-items]");
+        var totalEl = document.querySelector("[data-cart-total]");
+        var countEl = document.querySelector("[data-cart-count]");
+        var shipMsg = document.querySelector("[data-ship-msg]");
+        var shipBar = document.querySelector("[data-ship-bar]");
+        var cartOk = document.querySelector("[data-cart-ok]");
+        function money(n) { return "$" + n.toFixed(2); }
+        function cartTotals() {
+          var count = 0, subtotal = 0;
+          Object.keys(cart).forEach(function (id) {
+            var p = PRODUCTS.find(function (x) { return x.id === id; });
+            count += cart[id]; subtotal += p.price * cart[id];
+          });
+          return { count: count, subtotal: subtotal };
+        }
+        function renderCart() {
+          var t = cartTotals();
+          countEl.textContent = t.count;
+          totalEl.textContent = money(t.subtotal);
+          var ids = Object.keys(cart);
+          if (!ids.length) {
+            itemsEl.innerHTML = '<p class="cf-empty">Your cart is empty.<br />Add a bag or two — your mornings will thank you.</p>';
+          } else {
+            itemsEl.innerHTML = ids.map(function (id) {
+              var p = PRODUCTS.find(function (x) { return x.id === id; });
+              return '<div class="cf-item"><div><div class="nm">' + p.name + '</div><div class="pr">' + money(p.price) + ' each</div>' +
+                '<button class="cf-rm" data-rm="' + id + '">Remove</button></div>' +
+                '<div class="cf-qty"><button data-dec="' + id + '" aria-label="Decrease quantity">−</button><span>' + cart[id] + '</span><button data-inc="' + id + '" aria-label="Increase quantity">+</button></div></div>';
+            }).join("");
+          }
+          var remaining = Math.max(0, 50 - t.subtotal);
+          shipMsg.textContent = remaining > 0 ? ("Add " + money(remaining) + " more for free shipping.") : "You've unlocked free shipping!";
+          shipBar.style.width = Math.min(100, (t.subtotal / 50) * 100) + "%";
+          itemsEl.querySelectorAll("[data-inc]").forEach(function (b) { b.addEventListener("click", function () { cart[b.getAttribute("data-inc")]++; renderCart(); }); });
+          itemsEl.querySelectorAll("[data-dec]").forEach(function (b) { b.addEventListener("click", function () { var id = b.getAttribute("data-dec"); cart[id]--; if (cart[id] <= 0) delete cart[id]; renderCart(); }); });
+          itemsEl.querySelectorAll("[data-rm]").forEach(function (b) { b.addEventListener("click", function () { delete cart[b.getAttribute("data-rm")]; renderCart(); }); });
+        }
+        function openCart() { drawerWrap.classList.add("open"); drawerWrap.setAttribute("aria-hidden", "false"); }
+        function closeCart() { drawerWrap.classList.remove("open"); drawerWrap.setAttribute("aria-hidden", "true"); }
+        document.querySelectorAll("[data-add]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var id = b.getAttribute("data-add");
+            cart[id] = (cart[id] || 0) + 1;
+            renderCart();
+            var old = b.textContent;
+            b.textContent = "Added ✓"; b.classList.add("added");
+            setTimeout(function () { b.textContent = old; b.classList.remove("added"); }, 1100);
+          });
+        });
+        document.querySelectorAll("[data-cart-open]").forEach(function (b) { b.addEventListener("click", openCart); });
+        document.querySelectorAll("[data-cart-close]").forEach(function (b) { b.addEventListener("click", closeCart); });
+        var checkoutBtn = document.querySelector("[data-checkout]");
+        if (checkoutBtn) checkoutBtn.addEventListener("click", function () {
+          if (!Object.keys(cart).length) { cartOk.textContent = "Your cart is empty — add a coffee first."; cartOk.classList.add("show"); return; }
+          cart = {}; renderCart();
+          cartOk.textContent = "Order placed — thank you! A confirmation email is on its way.";
+          cartOk.classList.add("show");
+          setTimeout(function () { cartOk.classList.remove("show"); }, 5000);
+        });
+        renderCart();
+
+        /* set sensible min dates */
+        var today = new Date().toISOString().split("T")[0];
+        ["rs-date", "dn-date", "sl-date"].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.min = today;
+        });
+      })();
+    </script>
+  </body>
 </html>

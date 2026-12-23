@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="Gentle family dentistry in Ottawa: exams, implants, Invisalign, whitening and emergency care. New patients welcome." />
+<link rel="icon" href="data:," />
+<title>Cedarline Dental — Gentle Dentistry in Ottawa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+<style>
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0}
+img{max-width:100%;display:block} button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+
+      /* ================= Shared project styles ================= */
+      .mini { font-size: 15.5px; line-height: 1.55; }
+      .mini h1, .mini h2, .mini h3 { line-height: 1.18; margin: 0; }
+      .mini p { margin: 0; }
+      .mini .mwrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+      .mini button { font-family: inherit; cursor: pointer; }
+      .mini input, .mini select, .mini textarea {
+        font: inherit; width: 100%; padding: 11px 13px; border-radius: 9px;
+        border: 1px solid #cfd4d0; background: #fff; color: #1c1f1d; min-height: 44px;
+      }
+      .mini label { display: block; font-weight: 600; font-size: 13.5px; margin-bottom: 6px; }
+      .mini .field { margin-bottom: 14px; }
+      .form-ok {
+        display: none; border-radius: 10px; padding: 14px 16px; font-weight: 600; font-size: 15px;
+      }
+      .form-ok.show { display: block; }
+      .mini .form-ok { scroll-margin-top: 88px; }
+      .mini section[id], .mini header[id] { scroll-margin-top: 64px; }
+      .mini-nav { position: sticky; top: 0; z-index: 30; }
+      .mini-nav .row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 12px; padding-bottom: 12px; }
+      .mini-nav .links { display: flex; gap: 4px; align-items: center; }
+      .mini-nav .links button {
+        background: none; border: 0; font-weight: 600; font-size: 14.5px; padding: 9px 11px; border-radius: 8px; color: inherit;
+      }
+      .burger { display: none; background: none; border: 0; padding: 9px; border-radius: 8px; color: inherit; }
+      @media (max-width: 720px) {
+        .mini-nav .links { display: none; }
+        .mini-nav .links.open {
+          display: flex; flex-direction: column; align-items: stretch; position: absolute;
+          left: 12px; right: 12px; top: calc(100% + 4px); padding: 10px; border-radius: 12px;
+        }
+        .burger { display: inline-flex; }
+        .mini-nav { position: sticky; }
+        .mini-nav .mwrap { position: relative; }
+      }
+    
+
+              .dn { background:#ffffff; color:#17323b; font-family:"Public Sans",system-ui,sans-serif; }
+              .dn .topbar { background:#0e6e6b; color:#eafffb; font-size:13.5px; }
+              .dn .topbar .mwrap { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding-top:8px; padding-bottom:8px; }
+              .dn .mini-nav { background:#fff; border-bottom:1px solid #dde8e7; }
+              .dn .logo { font-family:"Sora",sans-serif; font-weight:800; font-size:20px; color:#0e6e6b; letter-spacing:-.01em; }
+              .dn .logo small { display:block; font-family:"Public Sans",sans-serif; font-weight:600; font-size:11px; letter-spacing:.14em; color:#5c7a80; text-transform:uppercase; }
+              .dn .links.open { background:#fff; border:1px solid #dde8e7; box-shadow:0 14px 34px rgba(10,60,60,.14); }
+              .dn .links button:hover { background:#eef6f5; }
+              .dn .cta { background:#0e6e6b; color:#fff; border:0; border-radius:9px; padding:11px 18px; font-weight:700; min-height:44px; }
+              .dn-hero { background:#eef6f5; }
+              .dn-hero .grid { display:grid; grid-template-columns:1fr 1fr; gap:34px; align-items:center; padding:46px 0; }
+              .dn-hero h1 { font-family:"Sora",sans-serif; font-size:clamp(29px,4.4vw,44px); letter-spacing:-.02em; }
+              .dn-hero h1 span { color:#0e6e6b; }
+              .dn-hero p { color:#48666d; margin-top:14px; font-size:17px; }
+              .dn-hero img { border-radius:16px; width:100%; height:320px; object-fit:cover; }
+              .dn-badges { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+              .dn-badges span { background:#fff; border:1px solid #cfe3e0; border-radius:999px; padding:7px 13px; font-size:13px; font-weight:700; color:#0e6e6b; }
+              .dn-btn { background:#0e6e6b; color:#fff; border:0; border-radius:10px; padding:13px 22px; font-weight:700; min-height:48px; margin-top:24px; }
+              .dn-btn.ghost { background:#fff; color:#0e6e6b; border:1.5px solid #0e6e6b; margin-left:8px; }
+              .dn-sec { padding:44px 0; }
+              .dn-sec h2 { font-family:"Sora",sans-serif; font-size:clamp(24px,3.4vw,32px); letter-spacing:-.015em; margin-bottom:6px; }
+              .dn-sec .sub { color:#5c7a80; max-width:58ch; }
+              .dn-svc { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; }
+              .dn-svc .card { border:1px solid #dde8e7; border-radius:12px; padding:20px; }
+              .dn-svc .ic { width:46px; height:46px; border-radius:12px; background:#e2f2f0; display:flex; align-items:center; justify-content:center; color:#0e6e6b; margin-bottom:12px; }
+              .dn-svc h3 { font-size:16.5px; margin-bottom:5px; }
+              .dn-svc p { color:#5c7a80; font-size:14px; }
+              .dn-why { display:grid; grid-template-columns:1fr 1fr; gap:34px; align-items:center; }
+              .dn-why img { border-radius:14px; width:100%; height:290px; object-fit:cover; }
+              .dn-why ul { list-style:none; margin:16px 0 0; padding:0; }
+              .dn-why li { padding:9px 0 9px 30px; position:relative; border-bottom:1px dashed #dde8e7; font-weight:600; }
+              .dn-why li::before { content:"✓"; position:absolute; left:2px; color:#0e6e6b; font-weight:800; }
+              .dn-rev { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; }
+              .dn-rev .card { background:#f4faf9; border-radius:12px; padding:20px; }
+              .dn-rev .stars { color:#e8a20c; letter-spacing:2px; }
+              .dn-rev p { margin-top:8px; font-size:14.5px; }
+              .dn-rev b { display:block; margin-top:10px; font-size:13.5px; color:#5c7a80; }
+              .dn-faq { margin-top:22px; border-top:1px solid #dde8e7; }
+              .dn-faq details { border-bottom:1px solid #dde8e7; }
+              .dn-faq summary { cursor:pointer; font-weight:700; padding:15px 4px; font-size:15.5px; }
+              .dn-faq details p { padding:0 4px 16px; color:#48666d; font-size:14.5px; }
+              .dn-form { background:#eef6f5; border-radius:14px; padding:24px; margin-top:22px; }
+              .dn-form .grid { display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+              .dn .form-ok { background:#e2f2e4; color:#14532d; }
+              .dn-foot { background:#123c42; color:#bcd6d3; padding:30px 0; font-size:14.5px; }
+              .dn-foot .row { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+              .dn-foot b { color:#fff; font-family:"Sora",sans-serif; }
+              @media (max-width:820px){ .dn-hero .grid{grid-template-columns:1fr;} .dn-svc{grid-template-columns:1fr 1fr;} .dn-rev{grid-template-columns:1fr;} .dn-why{grid-template-columns:1fr;} }
+              @media (max-width:520px){ .dn-svc{grid-template-columns:1fr;} .dn-form .grid{grid-template-columns:1fr;} }
+            
+</style>
+</head>
+<body>
+<div class="mini dn">
+              <div class="topbar"><div class="mwrap">
+                <span>☎ (613) 555-0126</span><span>Mon–Fri 8–6 · Sat 9–3</span><span>Direct insurance billing</span>
+              </div></div>
+              <nav class="mini-nav">
+                <div class="mwrap row">
+                  <span class="logo">Cedarline<small>Dental Clinic · Ottawa</small></span>
+                  <div class="links" data-links>
+                    <button data-scroll="#dn-services">Services</button>
+                    <button data-scroll="#dn-why">Why us</button>
+                    <button data-scroll="#dn-faq">FAQ</button>
+                    <button class="cta" data-scroll="#dn-book">Book appointment</button>
+                  </div>
+                  <button class="burger" data-burger aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                </div>
+              </nav>
+              <header class="dn-hero">
+                <div class="mwrap grid">
+                  <div>
+                    <h1>Gentle dentistry for the whole family in <span>Ottawa</span>.</h1>
+                    <p>New patients welcome. Evening appointments, direct billing to most insurers, and a team that explains everything before it happens.</p>
+                    <div>
+                      <button class="dn-btn" data-scroll="#dn-book">Book an appointment</button>
+                      <button class="dn-btn ghost" data-scroll="#dn-services">Our services</button>
+                    </div>
+                    <div class="dn-badges"><span>✓ Direct billing</span><span>✓ Evening hours</span><span>✓ Free parking</span><span>✓ EN / FR</span></div>
+                  </div>
+                  <img src="https://cdn.prod.website-files.com/6894dd75b608a346cac6bbd9/68968693f3ab04b418a3adb2_ozkan-guner-aFqSRokmw2E-unsplash-p-1080.jpg" alt="Bright, modern treatment rooms at Cedarline Dental" loading="lazy" />
+                </div>
+              </header>
+              <section class="dn-sec" id="dn-services">
+                <div class="mwrap">
+                  <h2>Services</h2>
+                  <p class="sub">Complete care under one roof — no referrals across town.</p>
+                  <div class="dn-svc">
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2 0-2.5 1-4.5 1C5 4 3.5 6 3.5 8.5c0 4 2 5 2.5 8 .3 1.9.8 4.5 2.2 4.5 1.7 0 1.3-3 3.8-3s2.1 3 3.8 3c1.4 0 1.9-2.6 2.2-4.5.5-3 2.5-4 2.5-8C20.5 6 19 4 16.5 4 14.5 4 14 3 12 3z"/></svg></div><h3>Exams &amp; cleanings</h3><p>Checkups, digital X-rays and hygiene visits every 6 months keep small problems small.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Dental implants</h3><p>Permanent, natural-looking replacements for missing teeth, planned with 3D imaging.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 15c2.5 2 5.5 3 8 3s5.5-1 8-3M4 9c2.5-2 5.5-3 8-3s5.5 1 8 3"/></svg></div><h3>Invisalign®</h3><p>Clear aligners that straighten teeth without brackets — free consultation and scan.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></div><h3>Teeth whitening</h3><p>In-office whitening up to eight shades brighter in a single 90-minute visit.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="3.4"/><path d="M5.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5"/></svg></div><h3>Kids' dentistry</h3><p>Patient, playful first visits that set children up for a lifetime of easy checkups.</p></div>
+                    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4L2.8 20h18.4z"/><path d="M12 10v4.4M12 17.2v.3"/></svg></div><h3>Emergency care</h3><p>Toothache, chipped tooth, lost crown — same-day emergency slots every weekday.</p></div>
+                  </div>
+                </div>
+              </section>
+              <section class="dn-sec" id="dn-why" style="padding-top:6px;">
+                <div class="mwrap dn-why">
+                  <img src="https://ortho.wavemagazineonline.com/wp-content/uploads/sites/17/2018/12/dental-chair-stock-by-daniel-frank-at-unsplash.jpg" alt="Sunlit treatment suite at Cedarline Dental" loading="lazy" />
+                  <div>
+                    <h2>Why patients choose Cedarline</h2>
+                    <ul>
+                      <li>Transparent pricing — written estimate before any treatment</li>
+                      <li>Direct billing to most Canadian insurance plans</li>
+                      <li>Sedation options for anxious patients</li>
+                      <li>Bilingual team — English &amp; French</li>
+                      <li>Evening and Saturday appointments</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+              <section class="dn-sec" id="dn-faq" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Common questions</h2>
+                  <div class="dn-faq">
+                    <details><summary>Are you accepting new patients?</summary><p>Yes — new patients of all ages are welcome, and we can usually offer a first appointment within the same week.</p></details>
+                    <details><summary>Do you bill my insurance directly?</summary><p>We bill most major Canadian insurers directly, so you only pay the portion your plan doesn't cover.</p></details>
+                    <details><summary>What should I do about a toothache after hours?</summary><p>Call our main number and follow the prompts for the on-call dentist. For swelling or trauma, go to your nearest emergency department.</p></details>
+                    <details><summary>Where do I park?</summary><p>Free patient parking is available behind the clinic, and we're a 4-minute walk from Billings Bridge station.</p></details>
+                  </div>
+                </div>
+              </section>
+              <section class="dn-sec" id="dn-book" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Request an appointment</h2>
+                  <p class="sub">We confirm by phone within one business hour.</p>
+                  <form class="dn-form" data-appt-form novalidate>
+                    <div class="grid">
+                      <div class="field"><label for="dn-name">Full name</label><input id="dn-name" required placeholder="Your full name" /></div>
+                      <div class="field"><label for="dn-phone">Phone</label><input id="dn-phone" type="tel" required placeholder="(613) 555-0000" /></div>
+                      <div class="field"><label for="dn-service">Service</label>
+                        <select id="dn-service"><option>Exam &amp; cleaning</option><option>Tooth pain / emergency</option><option>Invisalign consultation</option><option>Implants consultation</option><option>Whitening</option><option>Kids' visit</option></select></div>
+                      <div class="field"><label for="dn-date">Preferred date</label><input id="dn-date" type="date" required /></div>
+                    </div>
+                    <p class="form-ok" data-ok></p>
+                    <button class="dn-btn" type="submit" style="margin-top:4px;">Request appointment</button>
+                  </form>
+                </div>
+              </section>
+              <footer class="dn-foot">
+                <div class="mwrap row">
+                  <span><b>Cedarline Dental</b> · 1280 Bank St, Ottawa, ON</span>
+                  <span>(613) 555-0126 · smile@cedarlinedental.ca</span>
+                </div>
+              </footer>
+            </div>
+<div style="background:#111312;color:#c9cfc9;padding:18px 22px;text-align:center;font:14px 'Public Sans',system-ui,sans-serif">
+Concept website designed and built by <a href="../" style="color:#fff;font-weight:700">Maryam Mohammadrezaei</a> — personal project. <a href="../" style="color:#e8c98a">View her portfolio</a>
+</div>
+<script>
+(function(){"use strict";
+
+document.querySelectorAll("[data-scroll]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var t=document.querySelector(btn.getAttribute("data-scroll"));
+    if(t) t.scrollIntoView({behavior:"smooth",block:"start"});
+    var l=document.querySelector("[data-links]"); if(l) l.classList.remove("open");
+  });
+});
+var burger=document.querySelector("[data-burger]"),links=document.querySelector("[data-links]");
+if(burger&&links) burger.addEventListener("click",function(){links.classList.toggle("open");});
+function fmtDate(iso){ if(!iso) return ""; var d=new Date(iso+"T12:00:00");
+  return d.toLocaleDateString("en-CA",{weekday:"long",month:"long",day:"numeric",year:"numeric"}); }
+function wireForm(form,buildMsg){ if(!form) return;
+  form.addEventListener("submit",function(e){ e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    var ok=form.querySelector("[data-ok]");
+    if(ok){ ok.textContent=buildMsg(form); ok.classList.add("show"); ok.scrollIntoView({block:"nearest",behavior:"smooth"}); }
+  });
+}
+document.querySelectorAll("[data-contact-form]").forEach(function(f){
+  wireForm(f,function(){ return f.querySelector("[data-ok]").textContent||"Thank you — expect a reply shortly."; });
+});
+var today=new Date().toISOString().split("T")[0];
+["rs-date","dn-date","sl-date"].forEach(function(id){var el=document.getElementById(id); if(el) el.min=today;});
+
+/* ---- dental appointment ---- */
+        wireForm(document.querySelector("[data-appt-form]"), function (f) {
+          var name = f.querySelector("#dn-name").value.trim();
+          var svc = f.querySelector("#dn-service").value;
+          var date = fmtDate(f.querySelector("#dn-date").value);
+          return "Thank you, " + name + ". Your request for " + svc.toLowerCase() + " on " + date + " is in — a confirmation call follows within one business hour.";
+        });
+
+        
+})();
+</script>
+</body>
+</html>

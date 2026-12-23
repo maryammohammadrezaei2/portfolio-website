@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="Clear legal advice for families and small businesses in Toronto: real estate, wills, family and corporate law." />
+<link rel="icon" href="data:," />
+<title>Holloway &amp; Birch LLP — Law Firm in Toronto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+<style>
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0}
+img{max-width:100%;display:block} button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+
+      /* ================= Shared project styles ================= */
+      .mini { font-size: 15.5px; line-height: 1.55; }
+      .mini h1, .mini h2, .mini h3 { line-height: 1.18; margin: 0; }
+      .mini p { margin: 0; }
+      .mini .mwrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+      .mini button { font-family: inherit; cursor: pointer; }
+      .mini input, .mini select, .mini textarea {
+        font: inherit; width: 100%; padding: 11px 13px; border-radius: 9px;
+        border: 1px solid #cfd4d0; background: #fff; color: #1c1f1d; min-height: 44px;
+      }
+      .mini label { display: block; font-weight: 600; font-size: 13.5px; margin-bottom: 6px; }
+      .mini .field { margin-bottom: 14px; }
+      .form-ok {
+        display: none; border-radius: 10px; padding: 14px 16px; font-weight: 600; font-size: 15px;
+      }
+      .form-ok.show { display: block; }
+      .mini .form-ok { scroll-margin-top: 88px; }
+      .mini section[id], .mini header[id] { scroll-margin-top: 64px; }
+      .mini-nav { position: sticky; top: 0; z-index: 30; }
+      .mini-nav .row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 12px; padding-bottom: 12px; }
+      .mini-nav .links { display: flex; gap: 4px; align-items: center; }
+      .mini-nav .links button {
+        background: none; border: 0; font-weight: 600; font-size: 14.5px; padding: 9px 11px; border-radius: 8px; color: inherit;
+      }
+      .burger { display: none; background: none; border: 0; padding: 9px; border-radius: 8px; color: inherit; }
+      @media (max-width: 720px) {
+        .mini-nav .links { display: none; }
+        .mini-nav .links.open {
+          display: flex; flex-direction: column; align-items: stretch; position: absolute;
+          left: 12px; right: 12px; top: calc(100% + 4px); padding: 10px; border-radius: 12px;
+        }
+        .burger { display: inline-flex; }
+        .mini-nav { position: sticky; }
+        .mini-nav .mwrap { position: relative; }
+      }
+    
+
+              .lg { background:#f7f5f0; color:#1e2a38; font-family:"Public Sans",system-ui,sans-serif; }
+              .lg .mini-nav { background:#16222e; color:#e9e4d8; }
+              .lg .logo { font-family:"Playfair Display",serif; font-size:21px; font-weight:700; letter-spacing:.02em; }
+              .lg .logo span { color:#c2a15c; }
+              .lg .links button { color:#e9e4d8; }
+              .lg .links button:hover { background:#22303e; }
+              .lg .links.open { background:#1d2c3a; border:1px solid #31424f; box-shadow:0 14px 34px rgba(0,0,0,.35); }
+              .lg .cta { background:#c2a15c; color:#16222e; border:0; border-radius:8px; padding:11px 18px; font-weight:800; min-height:44px; }
+              .lg-hero { background:#16222e; color:#f0ead9; }
+              .lg-hero .grid { display:grid; grid-template-columns:1.05fr 1fr; gap:34px; align-items:center; padding:48px 0; }
+              .lg-hero h1 { font-family:"Playfair Display",serif; font-size:clamp(29px,4.4vw,44px); font-weight:600; }
+              .lg-hero h1 span { color:#c2a15c; }
+              .lg-hero p { color:#c4ccd4; margin-top:14px; font-size:17px; }
+              .lg-hero img { border-radius:10px; width:100%; height:310px; object-fit:cover; }
+              .lg-btn { background:#c2a15c; color:#16222e; border:0; border-radius:8px; padding:13px 22px; font-weight:800; min-height:48px; margin-top:24px; }
+              .lg-stats { background:#c2a15c; color:#16222e; }
+              .lg-stats .mwrap { display:flex; gap:36px; flex-wrap:wrap; padding-top:18px; padding-bottom:18px; }
+              .lg-stats b { font-family:"Playfair Display",serif; font-size:25px; display:block; }
+              .lg-stats span { font-size:13px; font-weight:600; }
+              .lg-sec { padding:44px 0; }
+              .lg-sec h2 { font-family:"Playfair Display",serif; font-size:clamp(24px,3.4vw,32px); font-weight:600; margin-bottom:6px; }
+              .lg-sec .sub { color:#5a6a78; max-width:58ch; }
+              .lg-areas { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:24px; }
+              .lg-area { background:#fff; border:1px solid #e2ddd0; border-top:3px solid #c2a15c; border-radius:8px; padding:20px; }
+              .lg-area h3 { font-family:"Playfair Display",serif; font-size:19px; margin-bottom:6px; }
+              .lg-area p { color:#5a6a78; font-size:14.5px; }
+              .lg-team { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; }
+              .lg-lawyer { background:#fff; border:1px solid #e2ddd0; border-radius:8px; padding:20px; }
+              .lg-lawyer .mono { width:54px; height:54px; border-radius:50%; background:#16222e; color:#c2a15c; display:flex; align-items:center; justify-content:center; font-family:"Playfair Display",serif; font-weight:700; font-size:19px; margin-bottom:12px; }
+              .lg-lawyer h3 { font-size:16.5px; }
+              .lg-lawyer p { color:#5a6a78; font-size:14px; margin-top:4px; }
+              .lg-form { background:#16222e; color:#e9e4d8; border-radius:12px; padding:26px; margin-top:22px; }
+              .lg-form .grid { display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+              .lg-form label { color:#d8d2c2; }
+              .lg-form input, .lg-form select, .lg-form textarea { background:#1f3040; border-color:#31424f; color:#fff; }
+              .lg-form .form-ok { background:#22402a; color:#bfe6c8; }
+              .lg-submit { background:#c2a15c; color:#16222e; border:0; border-radius:8px; padding:13px 24px; font-weight:800; min-height:48px; margin-top:6px; }
+              .lg-foot { background:#101922; color:#93a3b1; padding:28px 0; font-size:14px; }
+              .lg-foot .row { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+              .lg-foot b { color:#e9e4d8; font-family:"Playfair Display",serif; font-size:16px; }
+              @media (max-width:820px){ .lg-hero .grid{grid-template-columns:1fr;} .lg-areas{grid-template-columns:1fr;} .lg-team{grid-template-columns:1fr;} .lg-form .grid{grid-template-columns:1fr;} }
+            
+</style>
+</head>
+<body>
+<div class="mini lg">
+              <nav class="mini-nav">
+                <div class="mwrap row">
+                  <span class="logo">Holloway &amp; <span>Birch</span></span>
+                  <div class="links" data-links>
+                    <button data-scroll="#lg-areas">Practice areas</button>
+                    <button data-scroll="#lg-team">Our lawyers</button>
+                    <button data-scroll="#lg-contact">Contact</button>
+                    <button class="cta" data-scroll="#lg-contact">Free consultation</button>
+                  </div>
+                  <button class="burger" data-burger aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                </div>
+              </nav>
+              <header class="lg-hero">
+                <div class="mwrap grid">
+                  <div>
+                    <h1>Clear legal advice for life's <span>biggest decisions.</span></h1>
+                    <p>A downtown Toronto law firm for families and small businesses — real estate, wills, family and corporate law, explained in plain language.</p>
+                    <button class="lg-btn" data-scroll="#lg-contact">Book a free consultation</button>
+                  </div>
+                  <img src="https://cdn.prod.website-files.com/68357a548d15891f5e540935/685d1db1aa8299246a33a6be_nasser-eledroos-456Ct_hXg7U-unsplash.jpg" alt="Holloway &amp; Birch lawyers reviewing a contract with a client" loading="lazy" />
+                </div>
+              </header>
+              <section class="lg-sec" id="lg-areas">
+                <div class="mwrap">
+                  <h2>Practice areas</h2>
+                  <p class="sub">Fixed-fee quotes for most matters — you'll know the cost before we start.</p>
+                  <div class="lg-areas">
+                    <div class="lg-area"><h3>Real estate law</h3><p>Purchases, sales and refinancing across the GTA, with same-week closings and remote signing.</p></div>
+                    <div class="lg-area"><h3>Wills &amp; estates</h3><p>Wills, powers of attorney and estate administration that protect your family and your wishes.</p></div>
+                    <div class="lg-area"><h3>Family law</h3><p>Separation agreements, parenting plans and support — negotiated calmly wherever possible.</p></div>
+                    <div class="lg-area"><h3>Business &amp; corporate</h3><p>Incorporation, contracts and shareholder agreements for Ontario small businesses.</p></div>
+                  </div>
+                </div>
+              </section>
+              <section class="lg-sec" id="lg-team" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Our lawyers</h2>
+                  <div class="lg-team">
+                    <div class="lg-lawyer"><div class="mono">EH</div><h3>Eleanor Holloway</h3><p>Managing partner · Real estate &amp; estates</p></div>
+                    <div class="lg-lawyer"><div class="mono">DO</div><h3>David Okafor</h3><p>Partner · Family law</p></div>
+                    <div class="lg-lawyer"><div class="mono">RN</div><h3>Rania Nasser</h3><p>Associate · Corporate law · EN / FR / AR</p></div>
+                  </div>
+                </div>
+              </section>
+              <section class="lg-sec" id="lg-contact" style="padding-top:6px;">
+                <div class="mwrap">
+                  <h2>Request a free consultation</h2>
+                  <p class="sub">A 20-minute call with a lawyer — no obligation, no jargon.</p>
+                  <form class="lg-form" data-contact-form novalidate>
+                    <div class="grid">
+                      <div class="field"><label for="lg-name">Full name</label><input id="lg-name" required placeholder="Your full name" /></div>
+                      <div class="field"><label for="lg-email">Email</label><input id="lg-email" type="email" required placeholder="you@email.ca" /></div>
+                      <div class="field"><label for="lg-area">Matter</label>
+                        <select id="lg-area"><option>Real estate</option><option>Wills &amp; estates</option><option>Family law</option><option>Business &amp; corporate</option><option>Something else</option></select></div>
+                      <div class="field"><label for="lg-phone">Phone (optional)</label><input id="lg-phone" type="tel" placeholder="(416) 555-0000" /></div>
+                    </div>
+                    <div class="field"><label for="lg-msg">Briefly, what do you need help with?</label><textarea id="lg-msg" rows="3" required placeholder="e.g. Buying our first home, closing in June…"></textarea></div>
+                    <p class="form-ok" data-ok>Request received — a lawyer will reply within one business day to schedule your consultation.</p>
+                    <button class="lg-submit" type="submit">Request consultation</button>
+                  </form>
+                </div>
+              </section>
+              <footer class="lg-foot">
+                <div class="mwrap row">
+                  <span><b>Holloway &amp; Birch LLP</b> · 120 Adelaide St W, Suite 2400, Toronto, ON</span>
+                  <span>(416) 555-0192 · contact@hollowaybirch.ca</span>
+                </div>
+              </footer>
+            </div>
+<div style="background:#111312;color:#c9cfc9;padding:18px 22px;text-align:center;font:14px 'Public Sans',system-ui,sans-serif">
+Concept website designed and built by <a href="../" style="color:#fff;font-weight:700">Maryam Mohammadrezaei</a> — personal project. <a href="../" style="color:#e8c98a">View her portfolio</a>
+</div>
+<script>
+(function(){"use strict";
+
+document.querySelectorAll("[data-scroll]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var t=document.querySelector(btn.getAttribute("data-scroll"));
+    if(t) t.scrollIntoView({behavior:"smooth",block:"start"});
+    var l=document.querySelector("[data-links]"); if(l) l.classList.remove("open");
+  });
+});
+var burger=document.querySelector("[data-burger]"),links=document.querySelector("[data-links]");
+if(burger&&links) burger.addEventListener("click",function(){links.classList.toggle("open");});
+function fmtDate(iso){ if(!iso) return ""; var d=new Date(iso+"T12:00:00");
+  return d.toLocaleDateString("en-CA",{weekday:"long",month:"long",day:"numeric",year:"numeric"}); }
+function wireForm(form,buildMsg){ if(!form) return;
+  form.addEventListener("submit",function(e){ e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    var ok=form.querySelector("[data-ok]");
+    if(ok){ ok.textContent=buildMsg(form); ok.classList.add("show"); ok.scrollIntoView({block:"nearest",behavior:"smooth"}); }
+  });
+}
+document.querySelectorAll("[data-contact-form]").forEach(function(f){
+  wireForm(f,function(){ return f.querySelector("[data-ok]").textContent||"Thank you — expect a reply shortly."; });
+});
+var today=new Date().toISOString().split("T")[0];
+["rs-date","dn-date","sl-date"].forEach(function(id){var el=document.getElementById(id); if(el) el.min=today;});
+
+
+})();
+</script>
+</body>
+</html>

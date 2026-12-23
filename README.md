@@ -4,6 +4,6 @@ Junior Front-End Developer in Ottawa, Canada. I build responsive websites with H
 
 Live site: https://maryammohammadrezaei2.github.io/portfolio-website/
 
-Projects: Asterfield Studio, Copperbeak Coffee Roasters, Osteria Bruna, Cedarline Dental, Velvet Fern Hair Studio, Holloway & Birch.
+Projects: Asterfield Studio, Copperbeak Coffee Roasters, Osteria Miralume, Briarvane Dental, Lunissia Beauty Studio, Holloway & Birch.
 
 These are personal projects — concept websites I designed and built in 2026 to show my skills.
